@@ -1,0 +1,62 @@
+# Housing
+
+First draft, for the 160 × 100 mm stripboard and the separate load plate.
+Outside: 166.8 × 106.8 × 81.4 mm plus the QS8. Every part fits the 180 × 180 mm bed of the Prusa MINI.
+
+```sh
+sudo apt install openscad python3-pip
+pip install trimesh manifold3d
+./build.sh      # writes stl/, then checks meshes, bed size and collisions
+```
+
+Open `lipotester_housing.scad` in OpenSCAD for the assembly; `explode=70` lifts the lid.
+
+## Layout
+
+- **Base:** load plate at the back, fuse block at the front next to the QS8, so the unfused wire is short.
+- **Lid:** carries the stripboard (component side up), display and buttons. Six screws, then the
+  lid folds away and the fuse and load plate are open.
+- **QS8 holder:** two loose parts dropped into the base. Pulling presses the front part against the
+  housing wall, pushing presses the rear plate against two ribs. No screw carries the plug force.
+- **Balance lead and probe:** in the two slots at the left; a cable tie inside each stops the pull.
+
+## Measure before printing
+
+The variables under "Measure these" in the model are partly assumptions.
+
+| What | Status |
+| --- | --- |
+| QS8 male | Size from one shop, "approximately". That the wide 13.5 mm part is at the solder end is assumed; the hold against pulling depends on it |
+| OLED | Outline 44.5 × 37 mm is published. Thickness and position of the picture are assumed |
+| Fuse block | Read from an unlabelled outline drawing |
+| Buttons | 12 mm panel type, at most 18 mm deep, assumed |
+| ESP32 USB height | Assumed 14.2 mm above the board, on sockets |
+
+## Printing
+
+PETG, 0.4 mm nozzle, 0.2 mm layers, no supports, skirt off. `stl/` is already in print orientation.
+Not PLA: the "firmware oscillates" fault puts 6 W into the plate, roughly 65 °C by estimate.
+`oled_bar` is needed twice.
+
+PrusaSlicer 2.7.2, "0.20mm QUALITY @MINI", Generic PETG:
+
+| Part | Time | Filament |
+| --- | --- | --- |
+| base | 8 h 46 min | 104 g |
+| lid | 7 h 26 min | 95 g |
+| qs8_front | 38 min | 8 g |
+| qs8_rear | 14 min | 3 g |
+| oled_bar, each | 11 min | 1.5 g |
+
+The slicer warns about a long bridge in the lid. The USB opening is the widest one, 27 mm.
+
+Hardware: 6 M3 heat-set inserts (5.7 mm) and M3×8 for the lid; M3×8 straight into the plastic for the
+stripboard (5), load plate (4) and display (4); 2 M3×8 with washers on top of the QS8 holder.
+Screw the fuse block down through its own holes; the floor there is 6 mm thick.
+
+## What the board plan (phase 3) must keep
+
+- 3.2 mm holes at x/y from the back left corner: 16/3, 129.5/3, 4/97, 69/97, 156/97 mm, with
+  nylon washers on the copper side.
+- ESP32 at the back right, USB facing the back edge.
+- At most 18 mm component height, 9 mm under the display and nothing tall under the buttons.
