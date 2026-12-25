@@ -203,17 +203,16 @@ module oled_bar() difference() {     // two needed
 }
 
 // ---- hardware, for the pictures and the fit check ----
-module hw_plate() {
-    zp = plate_lift;
-    at_board(plate_pos.x, plate_pos.y) {
-        color("silver") translate([0, -plate.y, zp]) cube(plate);
-        color("goldenrod") for (i = [0:3]) translate([15 + 29.2*i, -plate.y/2 - 1, zp + plate.z]) {
-            cbox([28, 28, 14.2]);
-            translate([0, 0, 5]) cbox([4, 51, 4]);
-        }
-        color("dimgray") for (i = [0:2]) translate([126, -8 - 14*i, zp + plate.z]) cbox([16, 10.5, 4.6]);
+module at_plate() at_board(plate_pos.x, plate_pos.y) translate([0, 0, plate_lift]) children();
+module hw_plate() { hw_sheet(); hw_resistors(); hw_to220(); }
+module hw_sheet() color("silver") at_plate() translate([0, -plate.y, 0]) cube(plate);
+module hw_resistors() color("goldenrod") at_plate()
+    for (i = [0:3]) translate([15 + 29.2*i, -plate.y/2 - 1, plate.z]) {
+        cbox([28, 28, 14.2]);
+        translate([0, 0, 5]) cbox([4, 51, 4]);
     }
-}
+module hw_to220() color("dimgray") at_plate()
+    for (i = [0:2]) translate([126, -8 - 14*i, plate.z]) cbox([16, 10.5, 4.6]);
 module hw_fuse() color("firebrick") at_board(fuse_x + fuse_l/2, qs_yd) translate([0, 0, pad_h])
     cbox([fuse_l, fuse_w, fuse_h]);
 module hw_qs8() color("gold") at_qs() translate([qs_body, 0, qs_z]) {
@@ -221,27 +220,41 @@ module hw_qs8() color("gold") at_qs() translate([qs_body, 0, qs_z]) {
     translate([-qs_len, -qs_span/2, -qs_w_front/2]) cube([qs_len, qs_span, qs_w_front]);
 }
 module on_pcb(x, yd, w, d, h) at_board(x + w/2, yd + d/2) translate([0, 0, z_pcb + pcb.z + 0.01]) cbox([w, d, h]);
+// name, x, yd, w, d, h. Footprints from the design check, heights assumed.
+board_parts = [
+    ["Balance plug", 4, 6, 10, 20, 18],
+    ["Voltage dividers", 18, 6, 32, 32, 8],
+    ["ADS1115, cells 1 and 2", 54, 6, 17, 28, 15],
+    ["ADS1115, cells 3 and 4", 73, 6, 17, 28, 15],
+    ["ADS1115, cells 5 and 6", 92, 6, 17, 28, 15],
+    ["ADS1115, current and pack", 111, 6, 17, 28, 15],
+    ["ESP32-S3 board", 131, 6, 26, 70, 17],
+    ["5 V supply", 8, 50, 34, 18, 18],
+    ["Gate driver", 54, 48, 26, 20, 9],
+    ["One-shot timer", 92, 44, 30, 28, 9],
+    ["4.7 uF film capacitor", 122.5, 38, 7.5, 26, 18],  // ECQ-E1475KF
+    ["Terminals to the load plate", 8, 84, 56, 12, 14],
+    ["Header for display, buttons, probe", 74, 84, 54, 12, 12],
+];
 module hw_lid() {
+    hw_board();
+    color("gray") for (p = board_parts) on_pcb(p[1], p[2], p[3], p[4], p[5]);
+    hw_oled();
+    hw_buttons();
+}
+module hw_board() {
     color("seagreen") difference() {
         at_board(0, pcb.y) translate([0, 0, z_pcb]) cube(pcb);
         for (p = board_screws) at_board(p[0], p[1]) translate([0, 0, z_pcb - 1]) cylinder(d = 3.2, h = 5);
     }
-    color("gray") {   // [x, yd, w, d, h]; footprints from the design check, heights assumed
-        on_pcb(4, 6, 10, 20, 18);      // balance plug
-        on_pcb(18, 6, 32, 32, 8);      // dividers
-        for (x = [54, 73, 92, 111]) on_pcb(x, 6, 17, 28, 15);  // ADS1115
-        on_pcb(131, 6, 26, 70, 17);    // ESP32
-        on_pcb(8, 50, 34, 18, 18);     // supply
-        on_pcb(54, 48, 26, 20, 9);     // driver
-        on_pcb(92, 44, 30, 28, 9);     // one-shot
-        on_pcb(122.5, 38, 7.5, 26, 18); // 4.7 uF film, ECQ-E1475KF
-        on_pcb(8, 84, 56, 12, 14);     // terminals to the plate
-        on_pcb(74, 84, 54, 12, 12);    // panel header
-    }
+}
+module hw_oled() {
     color("navy") at_board(oled_c.x, oled_c.y) translate([0, 0, z_lid - oled_stack])
         cbox([oled_w, oled_h, oled_stack]);
     color("navy") at_board(oled_c.x, oled_c.y) translate([0, 0, z_lid - oled_stack - 6])
         cbox([oled_w - 14, 20, 6]);    // plug on the back of the display
+}
+module hw_buttons() {
     color("black") for (b = buttons) at_board(b[0], b[1]) {
         translate([0, 0, z_lid - btn_depth]) cylinder(d = btn_d - 0.4, h = btn_depth + top_t + 3);
         translate([0, 0, z_lid - 3]) cylinder(d = btn_nut, h = 2.9);
@@ -264,7 +277,7 @@ else if (part == "a_bars") bars_in_place();
 else if (part == "hw_base") { hw_plate(); hw_fuse(); }
 else if (part == "hw_qs8") hw_qs8();
 else if (part == "hw_lid") hw_lid();
-else {
+else if (part != "none") {
     color("#e8803a") base();
     color("#444") { qs_front(); qs_rear(); }
     if (show_hardware) { hw_plate(); hw_fuse(); hw_qs8(); }

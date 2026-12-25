@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>LipoTester housing in 3D</title>
+<meta name="claude:search" content="Interactive 3D model viewer for the printable housing of a LiPo battery tester. Rotate and zoom the orange case, pull it apart with a slider, cut it open, hide parts and tap one to see its name and size. Also: enclosure preview, exploded view, CAD viewer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15191c);--panel:light-dark(#fff,#1d2327);--ink:light-dark(#171c1f,#eef1f2);--soft:light-dark(#566066,#a5b0b6);--line:light-dark(#d5dadd,#38424a);--accent:light-dark(#b8480b,#ff9450);--on:light-dark(#fff,#1b1009)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Overpass,system-ui,sans-serif;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr) 300px;overflow:hidden}
+#stage{position:relative;overflow:hidden}
+canvas{display:block;position:absolute;inset:0;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+h1{position:absolute;left:20px;top:18px;margin:0;font-size:clamp(20px,3vw,30px);line-height:1.05;font-weight:800;pointer-events:none}
+#info{position:absolute;left:20px;bottom:16px;right:20px;margin:0;pointer-events:none}
+#info b{display:block;font-size:19px}#info span{color:var(--soft)}
+aside{background:var(--panel);border-left:1px solid var(--line);padding:18px 20px;overflow-y:auto;display:grid;gap:18px;align-content:start}
+label.range{display:grid;gap:2px;font-weight:600}
+input[type=range]{width:100%;height:36px;margin:0;accent-color:var(--accent)}
+fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:600;margin-bottom:6px}
+#views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+button{font:inherit;min-height:44px;border:1px solid var(--line);border-radius:6px;background:none;color:inherit;cursor:pointer;padding:4px}
+button:hover{border-color:var(--accent)}button:active{background:var(--accent);color:var(--on)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.check{display:flex;align-items:center;gap:10px;min-height:40px;cursor:pointer}
+.check input{width:20px;height:20px;margin:0;accent-color:var(--accent);flex:none}
+aside p{margin:0;color:var(--soft);font-size:14px}
+@media(max-width:640px){body{grid-template:minmax(0,1fr) auto/minmax(0,1fr)}aside{border-left:0;border-top:1px solid var(--line);max-height:44vh;padding:12px 16px;gap:10px}#checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}h1{left:16px;top:14px}#info{left:16px;bottom:10px}}
+</style></head><body>
+<main id="stage">
+<h1>LipoTester housing</h1>
+<p id="info" aria-live="polite"><b id="name">Loading the model…</b><span id="size"></span></p>
+</main>
+<aside>
+<label class="range" for="apart">Pull apart<input type="range" id="apart" min="0" max="100" value="60"></label>
+<label class="range" for="cut">Cut open from the front<input type="range" id="cut" min="0" max="100" value="0"></label>
+<fieldset><legend>View</legend><div id="views"></div></fieldset>
+<fieldset><legend>Show</legend><div id="checks">
+<label class="check" for="s-lid"><input type="checkbox" id="s-lid" checked>Lid</label>
+<label class="check" for="s-base"><input type="checkbox" id="s-base" checked>Base</label>
+<label class="check" for="s-holder"><input type="checkbox" id="s-holder" checked>QS8 holder, clamps</label>
+<label class="check" for="s-board"><input type="checkbox" id="s-board" checked>Board, display</label>
+<label class="check" for="s-plate"><input type="checkbox" id="s-plate" checked>Load plate, fuse, QS8</label>
+<label class="check" for="clear"><input type="checkbox" id="clear">See-through case</label>
+</div></fieldset>
+<p>Components are plain blocks that show the space reserved for them. Wires and screws are not drawn.</p>
+</aside>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), stage = $('stage');
+const HINT = ['Tap a part for its name', 'Drag to rotate, scroll or pinch to zoom, right-drag or two fingers to move'];
+const COLORS = {base: '#e8803a', lid: '#e8803a', labels: '#ffffff', qs_front: '#4a5157', qs_rear: '#4a5157', bars: '#4a5157',
+  qs8: '#f2c21b', fuse: '#b3261e', sheet: '#c3c9cd', resistors: '#c9992e', to220: '#5a6268', board: '#2f8f5b',
+  oled: '#1c2f6b', buttons: '#22272b', board_part: '#7d8b96'};
+const VIEWS = {Angled: [-.55, -1, .62], Front: [0, -1, .12], Back: [0, 1, .3], Left: [-1, -.12, .15], Right: [1, 0, .15], Top: [0, -.001, 1]};
+const LIFT = 150, CENTER = [81, 51], DEPTH = [-3, 105];
+const say = (a, b) => { $('name').textContent = a; $('size').textContent = b; };
+const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)).buffer;
+
+async function start(saved) {
+  const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.localClippingEnabled = true;
+  stage.prepend(renderer.domElement);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 5, 3000);
+  camera.up.set(0, 0, 1);
+  scene.add(new THREE.HemisphereLight('#ffffff', '#8a8f94', .75));
+  const sun = new THREE.DirectionalLight('#ffffff', .55);
+  sun.position.set(-.5, -.3, .8);
+  camera.add(sun); scene.add(camera);
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
+  let queued = false, picked = null, moved = !!saved.camera;
+  const draw = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; renderer.render(scene, camera); }); } };
+  controls.addEventListener('change', draw);
+  controls.addEventListener('start', () => moved = true);
+
+  const response = await fetch('model.json');
+  if (!response.ok) throw Error('HTTP ' + response.status);
+  const parts = (await response.json()).map(p => {
+    const index = new Uint16Array(bytes(p.faces)), raw = new Int16Array(bytes(p.points));
+    const pos = new Float32Array(index.length * 3);
+    index.forEach((v, i) => { for (let k = 0; k < 3; k++) pos[3 * i + k] = raw[3 * v + k] * .01; });
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geometry.computeVertexNormals();
+    const material = new THREE.MeshLambertMaterial({color: COLORS[p.body], side: THREE.DoubleSide, clippingPlanes: [plane],
+      polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1});
+    const mesh = new THREE.Mesh(geometry, material);
+    const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geometry, 30),
+      new THREE.LineBasicMaterial({color: '#1a1410', transparent: true, opacity: .38, clippingPlanes: [plane]}));
+    edges.visible = p.body !== 'labels';
+    mesh.add(edges); mesh.position.set(-CENTER[0], -CENTER[1], 0);
+    scene.add(mesh);
+    return Object.assign(mesh, {part: p});
+  });
+
+  const shown = p => $(p.group === 'housing' ? (p.body === 'base' ? 's-base' : 's-lid') : 's-' + p.group).checked;
+  function pick(mesh) {
+    picked = mesh;
+    parts.forEach(m => m.material.emissive.set(m === mesh ? '#5a2400' : '#000000'));
+    if (!mesh) return say(...HINT);
+    const p = mesh.part, body = p.body === 'labels' ? parts.find(m => m.part.body === 'lid').part : p;
+    const printed = ['housing', 'holder'].includes(p.group);
+    say(p.name, body.size.map(v => Math.round(v * 10) / 10).join(' × ') + ' mm' + (p.body === 'bars' ? ', both together' : printed ? ', printed' : ', reserved space'));
+  }
+  function update() {
+    const lift = $('apart').value / 100 * LIFT, cut = +$('cut').value;
+    plane.constant = cut ? -(DEPTH[0] + (DEPTH[1] - DEPTH[0]) * cut / 100 - CENTER[1]) : 1e4;
+    const clear = $('clear').checked;
+    for (const m of parts) {
+      m.visible = shown(m.part);
+      m.position.z = lift * m.part.lift;
+      const glass = clear && (m.part.body === 'base' || m.part.body === 'lid');
+      if (m.material.transparent !== glass) m.material.needsUpdate = true;
+      m.material.transparent = glass; m.material.opacity = glass ? .22 : 1; m.material.depthWrite = !glass;
+    }
+    if (picked && !picked.visible) pick(null);
+    controls.target.z = 38 + lift / 2;
+    controls.update(); draw();
+  }
+  function look(dir) {
+    const lift = $('apart').value / 100 * LIFT, v = new THREE.Vector3(...dir).normalize();
+    const radius = Math.hypot(100, 60, 45 + lift / 2);
+    const half = Math.atan(Math.tan(camera.fov * Math.PI / 360) * Math.min(1, camera.aspect));
+    controls.target.set(-5, 0, 38 + lift / 2);
+    camera.position.copy(controls.target).addScaledVector(v, radius / Math.sin(half) * .92);
+    controls.update(); draw();
+  }
+  $('views').innerHTML = Object.keys(VIEWS).map(n => `<button type="button">${n}</button>`).join('');
+  $('views').onclick = e => { const v = VIEWS[e.target.textContent]; if (v && e.target.tagName === 'BUTTON') { moved = false; look(v); } };
+  document.querySelectorAll('aside input').forEach(e => e.addEventListener('input', update));
+
+  // A tap picks a part, a drag rotates
+  const ray = new THREE.Raycaster(), el = renderer.domElement;
+  let down = null;
+  el.addEventListener('pointerdown', e => down = e.isPrimary ? [e.clientX, e.clientY] : null);
+  el.addEventListener('pointerup', e => {
+    if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return;
+    const r = el.getBoundingClientRect();
+    ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), camera);
+    const hit = ray.intersectObjects(parts.filter(m => m.visible && !m.material.transparent))
+      .find(h => h.object.part && plane.distanceToPoint(h.point) >= 0);
+    pick(hit ? hit.object : null); draw();
+  });
+
+  for (const [id, v] of Object.entries(saved.fields || {})) if ($(id)) $(id)[typeof v === 'boolean' ? 'checked' : 'value'] = v;
+  const size = () => {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    if (!w || !h) return;
+    renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+    if (!moved) look(VIEWS.Angled);
+    draw();
+  };
+  size(); update();
+  if (saved.camera) { camera.position.fromArray(saved.camera); controls.target.fromArray(saved.target); controls.update(); }
+  const resized = new ResizeObserver(size); resized.observe(stage);
+  pick(null);
+  window.claude?.hot?.snapshot(() => ({camera: moved ? camera.position.toArray() : null, target: controls.target.toArray(),
+    fields: Object.fromEntries([...document.querySelectorAll('aside input')].map(e => [e.id, e.type === 'checkbox' ? e.checked : e.value]))}));
+}
+const boot = d => start(d || {}).catch(e => { console.error(e); say('The 3D view could not start', 'Reload the page. It needs WebGL and the model file.'); });
+window.claude?.hot?.ready ? window.claude.hot.ready(boot) : boot(window.claude?.hot?.data);
+}
+</script></body></html>
