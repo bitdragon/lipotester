@@ -1,0 +1,129 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700' font-family='Helvetica,Arial,sans-serif' font-size='14'><title>One-shot, lockout and gate driver</title><rect width='1000' height='700' fill='#fff'/>
+<text x='24' y='30' text-anchor='start' font-size='17' fill='#111' font-weight='600'>One-shot, lockout and gate driver on the breadboard</text>
+<rect x='330' y='70' width='230' height='230' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='548' y='266' text-anchor='end' font-size='14' fill='#111' font-weight='600'>CD74HC4538, half 1</text>
+<text x='548' y='284' text-anchor='end' font-size='12' fill='#444'>15 ms pulse</text>
+<text x='338' y='115' text-anchor='start' font-size='13' fill='#111'>A</text>
+<text x='324' y='105' text-anchor='end' font-size='12' fill='#444'>4</text>
+<text x='338' y='155' text-anchor='start' font-size='13' fill='#111'>B</text>
+<text x='324' y='145' text-anchor='end' font-size='12' fill='#444'>5</text>
+<text x='338' y='195' text-anchor='start' font-size='13' fill='#111'>RESET</text>
+<text x='324' y='185' text-anchor='end' font-size='12' fill='#444'>3</text>
+<text x='338' y='245' text-anchor='start' font-size='13' fill='#111'>RxCx</text>
+<text x='324' y='235' text-anchor='end' font-size='12' fill='#444'>2</text>
+<text x='338' y='285' text-anchor='start' font-size='13' fill='#111'>Cx</text>
+<text x='324' y='275' text-anchor='end' font-size='12' fill='#444'>1</text>
+<text x='552' y='115' text-anchor='end' font-size='13' fill='#111'>Q</text>
+<text x='566' y='105' text-anchor='start' font-size='12' fill='#444'>6</text>
+<text x='552' y='155' text-anchor='end' font-size='13' fill='#111'>Q̅</text>
+<text x='566' y='145' text-anchor='start' font-size='12' fill='#444'>7</text>
+<rect x='330' y='400' width='230' height='230' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='548' y='596' text-anchor='end' font-size='14' fill='#111' font-weight='600'>CD74HC4538, half 2</text>
+<text x='548' y='614' text-anchor='end' font-size='12' fill='#444'>1.5 s lockout</text>
+<text x='338' y='445' text-anchor='start' font-size='13' fill='#111'>B</text>
+<text x='324' y='435' text-anchor='end' font-size='12' fill='#444'>11</text>
+<text x='338' y='485' text-anchor='start' font-size='13' fill='#111'>A</text>
+<text x='324' y='475' text-anchor='end' font-size='12' fill='#444'>12</text>
+<text x='338' y='525' text-anchor='start' font-size='13' fill='#111'>RESET</text>
+<text x='324' y='515' text-anchor='end' font-size='12' fill='#444'>13</text>
+<text x='338' y='575' text-anchor='start' font-size='13' fill='#111'>RxCx</text>
+<text x='324' y='565' text-anchor='end' font-size='12' fill='#444'>14</text>
+<text x='338' y='615' text-anchor='start' font-size='13' fill='#111'>Cx</text>
+<text x='324' y='605' text-anchor='end' font-size='12' fill='#444'>15</text>
+<text x='552' y='445' text-anchor='end' font-size='13' fill='#111'>Q</text>
+<text x='566' y='435' text-anchor='start' font-size='12' fill='#444'>10</text>
+<text x='552' y='485' text-anchor='end' font-size='13' fill='#111'>Q̅</text>
+<text x='566' y='475' text-anchor='start' font-size='12' fill='#444'>9</text>
+<text x='590' y='445' text-anchor='start' font-size='12' fill='#444'>open</text>
+<polyline points='560,440 584,440' fill='none' stroke='#222' stroke-width='1.6'/>
+<rect x='24' y='80' width='130' height='60' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='89.0' y='107.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>GPIO21</text>
+<text x='89.0' y='125.0' text-anchor='middle' font-size='12' fill='#444'>FIRE</text>
+<polyline points='154,110 330,110' fill='none' stroke='#222' stroke-width='1.6'/>
+<circle cx='200' cy='110' r='3.6' fill='#222'/>
+<polyline points='200,110 200,124' fill='none' stroke='#222' stroke-width='1.6'/>
+<rect x='170' y='124' width='60' height='28' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='200.0' y='143.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>10 kΩ</text>
+<polyline points='200,152 200,160' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='190,160 210,160' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='194,164 206,164' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='198,168 202,168' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='330,240 170,240' fill='none' stroke='#222' stroke-width='1.6'/>
+<circle cx='220' cy='240' r='3.6' fill='#222'/>
+<rect x='100' y='226' width='70' height='28' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='135.0' y='245.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>100 kΩ</text>
+<polyline points='100,240 64,240' fill='none' stroke='#222' stroke-width='1.6'/>
+<text x='58' y='245' text-anchor='end' font-size='14' fill='#111'>3.3 V</text>
+<polyline points='330,280 220,280' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='220,280 220,288' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='210,288 230,288' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='214,292 226,292' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='218,296 222,296' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='220,240 220,246' fill='none' stroke='#222' stroke-width='1.6'/>
+<rect x='188' y='246' width='64' height='24' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='220.0' y='263.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>220 nF</text>
+<polyline points='220,270 220,280' fill='none' stroke='#222' stroke-width='1.6'/>
+<circle cx='220' cy='280' r='3.6' fill='#222'/>
+<polyline points='330,570 170,570' fill='none' stroke='#222' stroke-width='1.6'/>
+<circle cx='220' cy='570' r='3.6' fill='#222'/>
+<rect x='100' y='556' width='70' height='28' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='135.0' y='575.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>470 kΩ</text>
+<polyline points='100,570 64,570' fill='none' stroke='#222' stroke-width='1.6'/>
+<text x='58' y='575' text-anchor='end' font-size='14' fill='#111'>3.3 V</text>
+<polyline points='220,570 220,574' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='220,574 220,650' fill='none' stroke='#222' stroke-width='1.6'/>
+<rect x='190' y='590' width='60' height='24' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='220.0' y='607.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>47 Ω</text>
+<rect x='188' y='624' width='64' height='24' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='220.0' y='641.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>4.7 µF</text>
+<polyline points='220,648 220,656' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='210,656 230,656' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='214,660 226,660' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='218,664 222,664' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='330,610 290,610 290,650' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='290,648 290,656' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='280,656 300,656' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='284,660 296,660' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='288,664 292,664' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='560,150 600,150 600,330 300,330 300,150 330,150' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='560,480 630,480 630,350 280,350 280,190 330,190' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='560,110 660,110' fill='none' stroke='#222' stroke-width='1.6'/>
+<circle cx='660' cy='110' r='3.6' fill='#222'/>
+<polyline points='660,110 660,375 300,375 300,440 330,440' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='330,480 200,480' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='200,480 200,488' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='190,488 210,488' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='194,492 206,492' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='198,496 202,496' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='330,520 150,520' fill='none' stroke='#222' stroke-width='1.6'/>
+<text x='144' y='525' text-anchor='end' font-size='14' fill='#111'>3.3 V</text>
+<rect x='760' y='190' width='160' height='150' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='840' y='262' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>TC4427A</text>
+<text x='840' y='280' text-anchor='middle' font-size='12' fill='#444'>gate driver, 5 V</text>
+<text x='768' y='225' text-anchor='start' font-size='13' fill='#111'>IN A</text>
+<text x='754' y='215' text-anchor='end' font-size='12' fill='#444'>2</text>
+<text x='768' y='315' text-anchor='start' font-size='13' fill='#111'>IN B</text>
+<text x='754' y='305' text-anchor='end' font-size='12' fill='#444'>4</text>
+<text x='912' y='225' text-anchor='end' font-size='13' fill='#111'>OUT A</text>
+<text x='912' y='315' text-anchor='end' font-size='13' fill='#111'>OUT B</text>
+<text x='926' y='214' text-anchor='start' font-size='12' fill='#444'>7</text>
+<text x='926' y='304' text-anchor='start' font-size='12' fill='#444'>5</text>
+<polyline points='920,220 950,220' fill='none' stroke='#222' stroke-width='1.6'/>
+<polyline points='920,310 950,310' fill='none' stroke='#222' stroke-width='1.6'/>
+<text x='926' y='238' text-anchor='start' font-size='12' fill='#444'>MOSFET 1</text>
+<text x='926' y='328' text-anchor='start' font-size='12' fill='#444'>MOSFET 2</text>
+<polyline points='660,310 760,310' fill='none' stroke='#222' stroke-width='1.6'/>
+<circle cx='660' cy='310' r='3.6' fill='#222'/>
+<polyline points='200,110 200,50 710,50 710,220 760,220' fill='none' stroke='#222' stroke-width='1.6'/>
+<rect x='760' y='80' width='180' height='60' rx='3' fill='#f4f6f8' stroke='#222' stroke-width='1.6'/>
+<text x='850.0' y='107.0' text-anchor='middle' font-size='14' fill='#111' font-weight='600'>GPIO41</text>
+<text x='850.0' y='125.0' text-anchor='middle' font-size='12' fill='#444'>one-shot readback</text>
+<polyline points='660,110 760,110' fill='none' stroke='#222' stroke-width='1.6'/>
+<text x='700' y='382' text-anchor='start' font-size='13' fill='#111' font-weight='600'>Power pins, each with 100 nF to G:</text>
+<text x='700' y='406' text-anchor='start' font-size='13' fill='#111'>CD74HC4538: pin 16 to 3.3 V, pin 8 to G</text>
+<text x='700' y='428' text-anchor='start' font-size='13' fill='#111'>TC4427A: pin 6 to 5 V, pin 3 to G</text>
+<text x='700' y='450' text-anchor='start' font-size='13' fill='#111'>ADC modules: VDD to 3.3 V, GND to G</text>
+<text x='700' y='484' text-anchor='start' font-size='13' fill='#111' font-weight='600'>I²C, both ADC modules:</text>
+<text x='700' y='506' text-anchor='start' font-size='13' fill='#111'>SDA to GPIO4, 4.7 kΩ to 3.3 V</text>
+<text x='700' y='528' text-anchor='start' font-size='13' fill='#111'>SCL to GPIO5, 4.7 kΩ to 3.3 V</text>
+</svg>
