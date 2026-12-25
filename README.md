@@ -9,3 +9,4 @@ Bench tester for 6S LiPo packs: cell voltages on plug-in, internal resistance fr
 | test | Host tests against a simulated circuit: `make -C test` |
 | [hardware/housing](hardware/housing/README.md) | Printable housing, OpenSCAD, first draft |
 | [hardware/schematic](hardware/schematic/README.md) | KiCad schematic and parts list, draft |
+| [hardware/stripboard](hardware/stripboard/README.md) | Hole-by-hole stripboard plan, draft |
