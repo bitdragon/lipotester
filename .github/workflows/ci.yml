@@ -7,10 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: make -C test
+      - run: cmake -B build && cmake --build build && ctest --test-dir build --output-on-failure
   firmware:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: arduino/setup-arduino-cli@v2
-      - run: arduino-cli compile --profile esp32s3 --warnings all firmware/phase2_breadboard
+      - run: cmake -B build && cmake --build build --target firmware
