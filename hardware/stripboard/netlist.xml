@@ -1,0 +1,3008 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/work/sch/lipotester.kicad_sch</source>
+    <date>2026-12-25T17:59:18+0000</date>
+    <tool>Eeschema 9.0.8+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>LiPo tester, overview</title>
+        <company>LiPo tester</company>
+        <rev>0.1 draft</rev>
+        <date>2026-12-25</date>
+        <source>lipotester.kicad_sch</source>
+        <comment number="1" value="Draft until the breadboard results are in"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/">
+      <title_block>
+        <title>Load plate, 18 A path</title>
+        <company>LiPo tester</company>
+        <rev>0.1 draft</rev>
+        <date>2026-12-25</date>
+        <source>load_plate.kicad_sch</source>
+        <comment number="1" value="Draft until the breadboard results are in"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/">
+      <title_block>
+        <title>Voltage and current measurement</title>
+        <company>LiPo tester</company>
+        <rev>0.1 draft</rev>
+        <date>2026-12-25</date>
+        <source>measurement.kicad_sch</source>
+        <comment number="1" value="Draft until the breadboard results are in"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/">
+      <title_block>
+        <title>Controller, pulse limit and supply</title>
+        <company>LiPo tester</company>
+        <rev>0.1 draft</rev>
+        <date>2026-12-25</date>
+        <source>control.kicad_sch</source>
+        <comment number="1" value="Draft until the breadboard results are in"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D1">
+      <value>STPS30H100CT</value>
+      <fields>
+        <field name="MPN">STPS30H100CT</field>
+        <field name="Manufacturer">STMicroelectronics</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">Tab is VLOAD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="D_Schottky_Dual_CommonCathode_AKA_Parallel" description="Dual Schottky diode, common anode on pin 1"/>
+      <property name="MPN" value="STPS30H100CT"/>
+      <property name="Manufacturer" value="STMicroelectronics"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="Tab is VLOAD"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>1902e59b-18f8-5471-bd7a-0d752372ee73</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>P6KE33A</value>
+      <fields>
+        <field name="MPN">P6KE33A</field>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">Unidirectional TVS, band to VLOAD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="D_Zener" description="Zener diode"/>
+      <property name="MPN" value="P6KE33A"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="Unidirectional TVS, band to VLOAD"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>b879f860-68dd-5bc6-8bc2-06119bb1e666</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>5 A, 600 V DC</value>
+      <fields>
+        <field name="MPN">KLKD005.T</field>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">In fuse block Eaton BMM603-1SQ (DigiKey)</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Fuse" description="Fuse"/>
+      <property name="MPN" value="KLKD005.T"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="In fuse block Eaton BMM603-1SQ (DigiKey)"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>07a24fb5-1873-5674-a082-b054de0a7eaa</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>QS8 male</value>
+      <fields>
+        <field name="MPN">QS8-S</field>
+        <field name="Manufacturer"/>
+        <field name="Source">Hobby shop</field>
+        <field name="Location">Housing</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="QS8_Male" description="QS8 anti-spark connector, male"/>
+      <property name="MPN" value="QS8-S"/>
+      <property name="Manufacturer" value=""/>
+      <property name="Source" value="Hobby shop"/>
+      <property name="Location" value="Housing"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>38b1807d-a549-57e2-bba8-2b0f86e22c9a</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>Supply, ground</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>a63faff2-7189-5e13-bf41-d9db66237723</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>Gates</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>fa3745a7-201c-5eb8-bc2c-ed2cb61c6706</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>Current sense</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>1d74461d-420d-5e88-aa6a-c88d537de324</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>Pack sense</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>e24a9647-568d-55b5-a083-c039a6311fdb</tstamps>
+    </comp>
+    <comp ref="NT1">
+      <value>wire</value>
+      <fields>
+        <field name="Location">Load plate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="NetTie_2" description="Net tie, 2 pins"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="net tie short"/>
+      <property name="ki_fp_filters" value="Net*Tie*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>cd22bcca-87fb-5be6-95e1-a08839a20334</tstamps>
+    </comp>
+    <comp ref="NT2">
+      <value>wire</value>
+      <fields>
+        <field name="Location">Load plate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="NetTie_2" description="Net tie, 2 pins"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="net tie short"/>
+      <property name="ki_fp_filters" value="Net*Tie*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>8f9575d6-a167-595d-a91d-a74c64e43d0d</tstamps>
+    </comp>
+    <comp ref="Q1">
+      <value>CSD18532KCS</value>
+      <fields>
+        <field name="MPN">CSD18532KCS</field>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">Tab is the drain: keep Q1, Q2 and D1 insulated from each other</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Q_NMOS_GDS" description="N-MOSFET transistor, gate/drain/source"/>
+      <property name="MPN" value="CSD18532KCS"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="Tab is the drain: keep Q1, Q2 and D1 insulated from each other"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>a34cb4e8-649d-5088-b53f-ff4f3f7ae807</tstamps>
+    </comp>
+    <comp ref="Q2">
+      <value>CSD18532KCS</value>
+      <fields>
+        <field name="MPN">CSD18532KCS</field>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">Tab is the drain: keep Q1, Q2 and D1 insulated from each other</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Q_NMOS_GDS" description="N-MOSFET transistor, gate/drain/source"/>
+      <property name="MPN" value="CSD18532KCS"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="Tab is the drain: keep Q1, Q2 and D1 insulated from each other"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="transistor NMOS N-MOS N-MOSFET"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>f130c0ea-069a-57bb-b0a7-64ebd6e7f6fe</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>4R7</value>
+      <fields>
+        <field name="MPN">HS25 4R7 J</field>
+        <field name="Manufacturer">Arcol / Ohmite</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">25 W, pulsed only</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="HS25 4R7 J"/>
+      <property name="Manufacturer" value="Arcol / Ohmite"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="25 W, pulsed only"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>d79dcde1-69c2-5a90-b4c4-ebff4fb2d4cb</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>4R7</value>
+      <fields>
+        <field name="MPN">HS25 4R7 J</field>
+        <field name="Manufacturer">Arcol / Ohmite</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">25 W, pulsed only</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="HS25 4R7 J"/>
+      <property name="Manufacturer" value="Arcol / Ohmite"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="25 W, pulsed only"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>efdb65a2-997e-5511-be2f-d477ab854d9f</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>4R7</value>
+      <fields>
+        <field name="MPN">HS25 4R7 J</field>
+        <field name="Manufacturer">Arcol / Ohmite</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">25 W, pulsed only</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="HS25 4R7 J"/>
+      <property name="Manufacturer" value="Arcol / Ohmite"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="25 W, pulsed only"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>27f8912d-61e0-584f-a7b5-40abcf404694</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>4R7</value>
+      <fields>
+        <field name="MPN">HS25 4R7 J</field>
+        <field name="Manufacturer">Arcol / Ohmite</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">25 W, pulsed only</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="HS25 4R7 J"/>
+      <property name="Manufacturer" value="Arcol / Ohmite"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="25 W, pulsed only"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>d4757d9e-10ff-59fa-b9a1-320287ceda1b</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>47R5</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-47R5</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-47R5"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>5de47bca-5036-5be3-b854-223568ec888c</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-10K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-10K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>9576f1b3-13ec-5409-a291-450f2a546929</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>47R5</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-47R5</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-47R5"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>019c8d05-a0b5-5d2e-be59-f4e2d965990c</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-10K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-10K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>ccdad706-3a4c-5708-9766-2bfde2490dea</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>10k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-10K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">R9 keeps MID down during the self-check</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-10K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="R9 keeps MID down during the self-check"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>a8d180cf-f530-59c6-8d8b-cb15ce698a46</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">Solder directly to the QS8 plus contact</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="Solder directly to the QS8 plus contact"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>25b1902c-8538-52a8-ac43-445d28e2c287</tstamps>
+    </comp>
+    <comp ref="RS1">
+      <value>0R01 0.5%</value>
+      <fields>
+        <field name="MPN">PBV-R010-F1-0.5</field>
+        <field name="Manufacturer">Isabellenhuette</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Load plate</field>
+        <field name="Note">Pins 1/4 current, 2/3 sense in this symbol. Check against the datasheet drawing</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R_Shunt" description="Shunt resistor with Kelvin connections"/>
+      <property name="MPN" value="PBV-R010-F1-0.5"/>
+      <property name="Manufacturer" value="Isabellenhuette"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Load plate"/>
+      <property name="Note" value="Pins 1/4 current, 2/3 sense in this symbol. Check against the datasheet drawing"/>
+      <property name="Sheetname" value="Load plate, 18 A path"/>
+      <property name="Sheetfile" value="load_plate.kicad_sch"/>
+      <property name="ki_keywords" value="R res shunt resistor"/>
+      <property name="ki_fp_filters" value="R_*Shunt*"/>
+      <sheetpath names="/Load plate, 18 A path/" tstamps="/44e76d40-91af-51d4-8fdd-089510fa77a3/"/>
+      <tstamps>6b56f7bb-3750-55cc-9349-a81d80633c93</tstamps>
+    </comp>
+    <comp ref="A1">
+      <value>ADS1115 module, 0x48</value>
+      <fields>
+        <field name="MPN">1085</field>
+        <field name="Manufacturer">Adafruit</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Note">On a 10-pin socket Samtec SSW-110-01-T-S</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="ADS1115_Module" description="Adafruit 1085, ADS1115 16-bit ADC. Pin numbers count along the 10-pin header"/>
+      <property name="MPN" value="1085"/>
+      <property name="Manufacturer" value="Adafruit"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="On a 10-pin socket Samtec SSW-110-01-T-S"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>778d3a72-36a9-59fa-9c9e-efa2add0500e</tstamps>
+    </comp>
+    <comp ref="A2">
+      <value>ADS1115 module, 0x49</value>
+      <fields>
+        <field name="MPN">1085</field>
+        <field name="Manufacturer">Adafruit</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Note">On a 10-pin socket Samtec SSW-110-01-T-S</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="ADS1115_Module" description="Adafruit 1085, ADS1115 16-bit ADC. Pin numbers count along the 10-pin header"/>
+      <property name="MPN" value="1085"/>
+      <property name="Manufacturer" value="Adafruit"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="On a 10-pin socket Samtec SSW-110-01-T-S"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>7fa95e9a-1374-59c4-8e09-3da8a82b20a1</tstamps>
+    </comp>
+    <comp ref="A3">
+      <value>ADS1115 module, 0x4A</value>
+      <fields>
+        <field name="MPN">1085</field>
+        <field name="Manufacturer">Adafruit</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Note">On a 10-pin socket Samtec SSW-110-01-T-S</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="ADS1115_Module" description="Adafruit 1085, ADS1115 16-bit ADC. Pin numbers count along the 10-pin header"/>
+      <property name="MPN" value="1085"/>
+      <property name="Manufacturer" value="Adafruit"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="On a 10-pin socket Samtec SSW-110-01-T-S"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>4869d163-50bb-5232-8884-0d5442f70efd</tstamps>
+    </comp>
+    <comp ref="A4">
+      <value>ADS1115 module, 0x4B</value>
+      <fields>
+        <field name="MPN">1085</field>
+        <field name="Manufacturer">Adafruit</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Note">On a 10-pin socket Samtec SSW-110-01-T-S</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="ADS1115_Module" description="Adafruit 1085, ADS1115 16-bit ADC. Pin numbers count along the 10-pin header"/>
+      <property name="MPN" value="1085"/>
+      <property name="Manufacturer" value="Adafruit"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="On a 10-pin socket Samtec SSW-110-01-T-S"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>1acc82ca-b6dd-5569-85ee-d640c9289bae</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>793c063d-c990-59d8-8126-234407ac418a</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>6cadd64f-6404-5f21-bcfc-7cd04836ce99</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>51b1c231-4917-59be-a6d3-860a6b5ad24c</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>5481a246-ed28-54fb-905f-e8ea1d16c727</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>40282e2b-2858-5034-95d0-9dbc0c6841a6</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>13f53f34-bfd6-52d7-9a14-f640f7dcc51d</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>6e4b8f6d-5a2f-51e6-9bce-4d488ff27a5c</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>46161d94-133a-5a4e-b58c-17392f64b27b</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>aaca87c3-25c2-5b4f-af86-74afc6c75c66</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>937ee042-e02f-5f8f-9c22-2eeb74bd476c</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>891d67f8-70c3-5475-a59b-3e824631039e</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>b63613d6-f03b-50de-a4bc-f78d214cc18a</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>02aa8c18-1abb-54b4-a668-0efadd31eb63</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>e4b43998-02ac-5760-bd9f-b2958d0ed289</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>B7B-XH-A</value>
+      <fields>
+        <field name="MPN">B7B-XH-A(LF)(SN)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Pin 1 = battery minus. Check the lead with a meter</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Conn_01x07" description="Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="B7B-XH-A(LF)(SN)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Pin 1 = battery minus. Check the lead with a meter"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>3520fed2-d76b-5354-945a-dfd0cbd804cb</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>436272df-5a1a-5165-97a3-3be59f3f3290</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>225937e8-bf74-50ed-a8cd-feff8ee9b6c8</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>8f8c4bb7-090a-59b7-90bf-7a073186b867</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>5ae00939-45a5-556f-a012-5432421c3460</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>bfa19f4e-e805-541a-81cd-cf9c6a55bdec</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>6a2fd1a4-22d1-5cd3-9273-9a59cbc9c551</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>49k9 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B49K9CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Next to J2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B49K9CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Next to J2"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>24898ef3-e750-5b2c-8654-663ad5ea151a</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>d5bc7e73-5214-5a4d-abdd-9181c033135c</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>a3b3c1e6-c259-503b-adb4-5b7b51d707a4</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>ca7503c4-4963-578a-aa08-1d687f3d0018</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>ca6f86fb-65e2-59ca-ac8e-288b903356b1</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>a4a86a93-e33e-528f-8acd-4de5087e8e23</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>055e2564-d368-5084-ba19-dec64e3dd798</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>5k11 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B5K11CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B5K11CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>abebc036-e149-54a4-806a-f37b6fc4a158</tstamps>
+    </comp>
+    <comp ref="R25">
+      <value>2k0 0.1%</value>
+      <fields>
+        <field name="MPN">YR1B2K0CC</field>
+        <field name="Manufacturer">TE Connectivity</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="YR1B2K0CC"/>
+      <property name="Manufacturer" value="TE Connectivity"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>d5b8a1b4-8294-579e-9c08-7b69e2ddd25d</tstamps>
+    </comp>
+    <comp ref="R26">
+      <value>47R5</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-47R5</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-47R5"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>fbd6d7eb-1d91-5b24-8775-ada5c90467f5</tstamps>
+    </comp>
+    <comp ref="R27">
+      <value>47R5</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-47R5</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-47R5"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>3954601a-2643-5689-82ea-d5ee5bfdc15c</tstamps>
+    </comp>
+    <comp ref="R28">
+      <value>4k75</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-4K75</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-4K75"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>d30c6505-c559-5f33-8e51-1fb77d87ccfc</tstamps>
+    </comp>
+    <comp ref="R29">
+      <value>4k75</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-4K75</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-4K75"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Voltage and current measurement"/>
+      <property name="Sheetfile" value="measurement.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Voltage and current measurement/" tstamps="/fc22c7bf-6140-543c-9c01-ef06a05e5535/"/>
+      <tstamps>8f9ef57c-fd87-5865-87b7-2bea507e1a55</tstamps>
+    </comp>
+    <comp ref="A5">
+      <value>ESP32-S3-DevKitC-1-N16R8</value>
+      <fields>
+        <field name="MPN">ESP32-S3-DevKitC-1-N16R8</field>
+        <field name="Manufacturer">Espressif</field>
+        <field name="Source">BerryBase</field>
+        <field name="Location">Board</field>
+        <field name="Note">On two 22-pin sockets Samtec SSW-122-01-T-S</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="ESP32-S3-DevKitC-1" description="Espressif ESP32-S3-DevKitC-1 on two 22-pin sockets, pin order of board v1.1"/>
+      <property name="MPN" value="ESP32-S3-DevKitC-1-N16R8"/>
+      <property name="Manufacturer" value="Espressif"/>
+      <property name="Source" value="BerryBase"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="On two 22-pin sockets Samtec SSW-122-01-T-S"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>8d5b7df4-471e-5012-b046-f3846b813d19</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>47u 63V</value>
+      <fields>
+        <field name="MPN">EEU-FC1J470BJ</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="EEU-FC1J470BJ"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>fb2ff1be-8d24-559b-98a0-af91845741c1</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>220n</value>
+      <fields>
+        <field name="MPN">MKS2D032201C00KI</field>
+        <field name="Manufacturer">WIMA</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">Film</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="MKS2D032201C00KI"/>
+      <property name="Manufacturer" value="WIMA"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Film"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>86539256-fd1f-589e-9a56-f2cfbe73503e</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>4u7</value>
+      <fields>
+        <field name="MPN">ECQ-E1475KF</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Note">Film, 26 x 7.5 x 18 mm</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="ECQ-E1475KF"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="Film, 26 x 7.5 x 18 mm"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>e00e07e8-e128-52dc-820c-d2ec5800c722</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>2c6f1942-2d43-502a-a7fd-d42f2604d09a</tstamps>
+    </comp>
+    <comp ref="C19">
+      <value>100n</value>
+      <fields>
+        <field name="MPN">K104K15X7RF53L2</field>
+        <field name="Manufacturer">Vishay</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="K104K15X7RF53L2"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>08da2c26-cd31-567f-8937-36860898ec8b</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>1N5817</value>
+      <fields>
+        <field name="MPN">1N5817</field>
+        <field name="Manufacturer">SMC Diode Solutions</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="D_Schottky" description="Schottky diode"/>
+      <property name="MPN" value="1N5817"/>
+      <property name="Manufacturer" value="SMC Diode Solutions"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>449b6c69-e0d7-5457-a368-b32f32805503</tstamps>
+    </comp>
+    <comp ref="DS1">
+      <value>OLED 1.5in RGB</value>
+      <fields>
+        <field name="MPN">14747</field>
+        <field name="Manufacturer">Waveshare</field>
+        <field name="Source">Welectron</field>
+        <field name="Location">Panel</field>
+        <field name="Note">Connects to J10 with its own 7-wire cable</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="OLED_1.5in_RGB" description="Waveshare 14747, SSD1351, 128 x 128"/>
+      <property name="MPN" value="14747"/>
+      <property name="Manufacturer" value="Waveshare"/>
+      <property name="Source" value="Welectron"/>
+      <property name="Location" value="Panel"/>
+      <property name="Note" value="Connects to J10 with its own 7-wire cable"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>cd64a033-1f13-50bd-9f61-f2811aeab09d</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>Buttons</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>306e89c8-b48a-506b-9c8c-196f580b3e7a</tstamps>
+    </comp>
+    <comp ref="J8">
+      <value>Button, ground</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>8c73287c-1ff0-57b7-b29d-1af91b162e4b</tstamps>
+    </comp>
+    <comp ref="J9">
+      <value>Probe</value>
+      <fields>
+        <field name="MPN">1729128</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Screw_Terminal_01x02" description="Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1729128"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="screw terminal"/>
+      <property name="ki_fp_filters" value="TerminalBlock*:*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>acdceabf-96e5-55e7-9a7c-d194cb270a39</tstamps>
+    </comp>
+    <comp ref="J10">
+      <value>OLED header</value>
+      <fields>
+        <field name="MPN">Pin header 1x7, 2.54 mm</field>
+        <field name="Manufacturer"/>
+        <field name="Source">Spare part of the Adafruit 1085 header strip</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="Conn_01x07" description="Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="Pin header 1x7, 2.54 mm"/>
+      <property name="Manufacturer" value=""/>
+      <property name="Source" value="Spare part of the Adafruit 1085 header strip"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>9b457bf8-ab50-5f51-80d1-c3849ac11085</tstamps>
+    </comp>
+    <comp ref="NT3">
+      <value>strip</value>
+      <fields>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="NetTie_2" description="Net tie, 2 pins"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="net tie short"/>
+      <property name="ki_fp_filters" value="Net*Tie*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>2376816e-20cc-5e9e-ab8b-6042cc9b30e6</tstamps>
+    </comp>
+    <comp ref="PS1">
+      <value>R-78HB5.0-0.5</value>
+      <fields>
+        <field name="MPN">R-78HB5.0-0.5</field>
+        <field name="Manufacturer">RECOM</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R-78HB5.0-0.5" description="300mA Step-Down DC/DC-Regulator, 36-72V input, 24V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3"/>
+      <property name="MPN" value="R-78HB5.0-0.5"/>
+      <property name="Manufacturer" value="RECOM"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="dc-dc recom Step-Down DC/DC-Regulator"/>
+      <property name="ki_fp_filters" value="Converter*DCDC*RECOM*R*78HB*0.5*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>87ea3965-1392-53ef-8100-0077423dfee2</tstamps>
+    </comp>
+    <comp ref="R30">
+      <value>10k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-10K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-10K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>00e3f97e-52fa-5eab-b0a4-85c920d1f37a</tstamps>
+    </comp>
+    <comp ref="R31">
+      <value>100k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-100K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-100K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>f0f6da88-78ad-5d12-a644-f3dd81156ae7</tstamps>
+    </comp>
+    <comp ref="R32">
+      <value>470k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-470K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-470K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>9e2778ce-0f2b-5749-9fd5-dfc2caf4c868</tstamps>
+    </comp>
+    <comp ref="R33">
+      <value>47R5</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-47R5</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-47R5"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>d8100061-afc6-5f82-8d6c-fb9774bf66fd</tstamps>
+    </comp>
+    <comp ref="R34">
+      <value>10k</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-10K</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">R34 keeps Q2 off if U1 is missing</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-10K"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="R34 keeps Q2 off if U1 is missing"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>0c7cff93-cf72-5a45-932a-598068c8b273</tstamps>
+    </comp>
+    <comp ref="R35">
+      <value>4k75</value>
+      <fields>
+        <field name="MPN">MFR-25FBF52-4K75</field>
+        <field name="Manufacturer">YAGEO</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="R" description="Resistor"/>
+      <property name="MPN" value="MFR-25FBF52-4K75"/>
+      <property name="Manufacturer" value="YAGEO"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>8f55059e-972f-52bb-84d2-fd0c3d295be4</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>Test</value>
+      <fields>
+        <field name="MPN">PS1024ABLK</field>
+        <field name="Manufacturer">E-Switch</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Panel</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="PS1024ABLK"/>
+      <property name="Manufacturer" value="E-Switch"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Panel"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>86ba6f12-57fb-5ec0-816c-23bd12d30825</tstamps>
+    </comp>
+    <comp ref="SW2">
+      <value>Pack up</value>
+      <fields>
+        <field name="MPN">PS1024ABLK</field>
+        <field name="Manufacturer">E-Switch</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Panel</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="PS1024ABLK"/>
+      <property name="Manufacturer" value="E-Switch"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Panel"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>96e5c83e-6af7-535d-9fdc-0cc8cf2ea74f</tstamps>
+    </comp>
+    <comp ref="SW3">
+      <value>Pack down</value>
+      <fields>
+        <field name="MPN">PS1024ABLK</field>
+        <field name="Manufacturer">E-Switch</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Panel</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="MPN" value="PS1024ABLK"/>
+      <property name="Manufacturer" value="E-Switch"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Panel"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>225882e8-bf9a-59e7-96af-5d3c53ecdc2f</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>CD74HC4538E</value>
+      <fields>
+        <field name="MPN">CD74HC4538E</field>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Board</field>
+        <field name="Note">In a 16-pin socket. Not the HCT type</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="CD74HC4538" description="Dual retriggerable one-shot. A: rising edge, B: falling edge. CX is ground inside"/>
+      <property name="MPN" value="CD74HC4538E"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="In a 16-pin socket. Not the HCT type"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>fea331aa-2511-53cf-8006-a82b552af766 acb7957f-f294-5a66-a34a-efda19bbde2b 0bb225e2-7b6d-5e85-9aaa-2e4cebbd74e7</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>TC4427ACPA</value>
+      <fields>
+        <field name="MPN">TC4427ACPA</field>
+        <field name="Manufacturer">Microchip</field>
+        <field name="Source">Mouser</field>
+        <field name="Location">Board</field>
+        <field name="Note">In an 8-pin socket</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="TC4427A" description="Dual non-inverting MOSFET driver, 4.5 to 18 V"/>
+      <property name="MPN" value="TC4427ACPA"/>
+      <property name="Manufacturer" value="Microchip"/>
+      <property name="Source" value="Mouser"/>
+      <property name="Location" value="Board"/>
+      <property name="Note" value="In an 8-pin socket"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>e119e789-265a-5bf2-935c-85221ce706bb</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>DS18B20 probe</value>
+      <fields>
+        <field name="MPN">381</field>
+        <field name="Manufacturer">Adafruit</field>
+        <field name="Source">DigiKey</field>
+        <field name="Location">Panel</field>
+        <field name="Note">Check the wire colours on its leaflet</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="lipotester" part="DS18B20_Probe" description="Waterproof DS18B20 on a cable. Pin numbers are arbitrary"/>
+      <property name="MPN" value="381"/>
+      <property name="Manufacturer" value="Adafruit"/>
+      <property name="Source" value="DigiKey"/>
+      <property name="Location" value="Panel"/>
+      <property name="Note" value="Check the wire colours on its leaflet"/>
+      <property name="Sheetname" value="Controller, pulse limit and supply"/>
+      <property name="Sheetfile" value="control.kicad_sch"/>
+      <sheetpath names="/Controller, pulse limit and supply/" tstamps="/0f7a5164-e5c3-5180-9e5b-dd93649b0210/"/>
+      <tstamps>d92958ea-ecde-59b4-b082-1d156006ffb5</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="lipotester" part="ADS1115_Module">
+      <description>Adafruit 1085, ADS1115 16-bit ADC. Pin numbers count along the 10-pin header</description>
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">ADS1115_Module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Adafruit 1085, ADS1115 16-bit ADC. Pin numbers count along the 10-pin header</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="SCL" type="input"/>
+        <pin num="4" name="SDA" type="bidirectional"/>
+        <pin num="5" name="ADDR" type="input"/>
+        <pin num="6" name="ALRT" type="open_collector"/>
+        <pin num="7" name="A0" type="input"/>
+        <pin num="8" name="A1" type="input"/>
+        <pin num="9" name="A2" type="input"/>
+        <pin num="10" name="A3" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="CD74HC4538">
+      <description>Dual retriggerable one-shot. A: rising edge, B: falling edge. CX is ground inside</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CD74HC4538</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Dual retriggerable one-shot. A: rising edge, B: falling edge. CX is ground inside</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CX" type="passive"/>
+        <pin num="2" name="RXCX" type="passive"/>
+        <pin num="3" name="~{RESET}" type="input"/>
+        <pin num="4" name="A" type="input"/>
+        <pin num="5" name="~{B}" type="input"/>
+        <pin num="6" name="Q" type="output"/>
+        <pin num="7" name="~{Q}" type="output"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="~{Q}" type="output"/>
+        <pin num="10" name="Q" type="output"/>
+        <pin num="11" name="~{B}" type="input"/>
+        <pin num="12" name="A" type="input"/>
+        <pin num="13" name="~{RESET}" type="input"/>
+        <pin num="14" name="RXCX" type="passive"/>
+        <pin num="15" name="CX" type="passive"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="Conn_01x07">
+      <description>Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x07</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="DS18B20_Probe">
+      <description>Waterproof DS18B20 on a cable. Pin numbers are arbitrary</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DS18B20_Probe</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Waterproof DS18B20 on a cable. Pin numbers are arbitrary</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="DQ" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="D_Schottky">
+      <description>Schottky diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="D_Schottky_Dual_CommonCathode_AKA_Parallel">
+      <description>Dual Schottky diode, common anode on pin 1</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky_Dual_CommonCathode_AKA_Parallel</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Dual Schottky diode, common anode on pin 1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="D_Zener">
+      <description>Zener diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="ESP32-S3-DevKitC-1">
+      <description>Espressif ESP32-S3-DevKitC-1 on two 22-pin sockets, pin order of board v1.1</description>
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">ESP32-S3-DevKitC-1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Espressif ESP32-S3-DevKitC-1 on two 22-pin sockets, pin order of board v1.1</field>
+      </fields>
+      <pins>
+        <pin num="J1-1" name="3V3" type="power_out"/>
+        <pin num="J1-2" name="3V3" type="passive"/>
+        <pin num="J1-3" name="RST" type="input"/>
+        <pin num="J1-4" name="GPIO4" type="bidirectional"/>
+        <pin num="J1-5" name="GPIO5" type="bidirectional"/>
+        <pin num="J1-6" name="GPIO6" type="bidirectional"/>
+        <pin num="J1-7" name="GPIO7" type="bidirectional"/>
+        <pin num="J1-8" name="GPIO15" type="bidirectional"/>
+        <pin num="J1-9" name="GPIO16" type="bidirectional"/>
+        <pin num="J1-10" name="GPIO17" type="bidirectional"/>
+        <pin num="J1-11" name="GPIO18" type="bidirectional"/>
+        <pin num="J1-12" name="GPIO8" type="bidirectional"/>
+        <pin num="J1-13" name="GPIO3" type="bidirectional"/>
+        <pin num="J1-14" name="GPIO46" type="bidirectional"/>
+        <pin num="J1-15" name="GPIO9" type="bidirectional"/>
+        <pin num="J1-16" name="GPIO10" type="bidirectional"/>
+        <pin num="J1-17" name="GPIO11" type="bidirectional"/>
+        <pin num="J1-18" name="GPIO12" type="bidirectional"/>
+        <pin num="J1-19" name="GPIO13" type="bidirectional"/>
+        <pin num="J1-20" name="GPIO14" type="bidirectional"/>
+        <pin num="J1-21" name="5V" type="power_in"/>
+        <pin num="J1-22" name="GND" type="passive"/>
+        <pin num="J3-1" name="GND" type="passive"/>
+        <pin num="J3-2" name="TX/GPIO43" type="bidirectional"/>
+        <pin num="J3-3" name="RX/GPIO44" type="bidirectional"/>
+        <pin num="J3-4" name="GPIO1" type="bidirectional"/>
+        <pin num="J3-5" name="GPIO2" type="bidirectional"/>
+        <pin num="J3-6" name="GPIO42" type="bidirectional"/>
+        <pin num="J3-7" name="GPIO41" type="bidirectional"/>
+        <pin num="J3-8" name="GPIO40" type="bidirectional"/>
+        <pin num="J3-9" name="GPIO39" type="bidirectional"/>
+        <pin num="J3-10" name="GPIO38" type="bidirectional"/>
+        <pin num="J3-11" name="GPIO37" type="bidirectional"/>
+        <pin num="J3-12" name="GPIO36" type="bidirectional"/>
+        <pin num="J3-13" name="GPIO35" type="bidirectional"/>
+        <pin num="J3-14" name="GPIO0" type="bidirectional"/>
+        <pin num="J3-15" name="GPIO45" type="bidirectional"/>
+        <pin num="J3-16" name="GPIO48" type="bidirectional"/>
+        <pin num="J3-17" name="GPIO47" type="bidirectional"/>
+        <pin num="J3-18" name="GPIO21" type="bidirectional"/>
+        <pin num="J3-19" name="GPIO20" type="bidirectional"/>
+        <pin num="J3-20" name="GPIO19" type="bidirectional"/>
+        <pin num="J3-21" name="GND" type="passive"/>
+        <pin num="J3-22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="Fuse">
+      <description>Fuse</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="NetTie_2">
+      <description>Net tie, 2 pins</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Net*Tie*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">NT</field>
+        <field name="Value">NetTie_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Net tie, 2 pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="OLED_1.5in_RGB">
+      <description>Waveshare 14747, SSD1351, 128 x 128</description>
+      <fields>
+        <field name="Reference">DS</field>
+        <field name="Value">OLED_1.5in_RGB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Waveshare 14747, SSD1351, 128 x 128</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="DIN" type="input"/>
+        <pin num="4" name="CLK" type="input"/>
+        <pin num="5" name="~{CS}" type="input"/>
+        <pin num="6" name="DC" type="input"/>
+        <pin num="7" name="~{RST}" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="QS8_Male">
+      <description>QS8 anti-spark connector, male</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">QS8_Male</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">QS8 anti-spark connector, male</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="Q_NMOS_GDS">
+      <description>N-MOSFET transistor, gate/drain/source</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NMOS_GDS</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">N-MOSFET transistor, gate/drain/source</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="D" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="R-78HB5.0-0.5">
+      <description>300mA Step-Down DC/DC-Regulator, 36-72V input, 24V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3</description>
+      <docs>https://www.recom-power.com/pdf/Innoline/R-78HBxx-0.5_L.pdf</docs>
+      <footprints>
+        <fp>Converter*DCDC*RECOM*R*78HB*0.5*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">R-78HB5.0-0.5</field>
+        <field name="Footprint">Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5_THT</field>
+        <field name="Datasheet">https://www.recom-power.com/pdf/Innoline/R-78HBxx-0.5_L.pdf</field>
+        <field name="Description">300mA Step-Down DC/DC-Regulator, 36-72V input, 24V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="R_Shunt">
+      <description>Shunt resistor with Kelvin connections</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*Shunt*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_Shunt</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Shunt resistor with Kelvin connections</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <docs>~</docs>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="Screw_Terminal_01x02">
+      <description>Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>TerminalBlock*:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Screw_Terminal_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="lipotester" part="TC4427A">
+      <description>Dual non-inverting MOSFET driver, 4.5 to 18 V</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TC4427A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Dual non-inverting MOSFET driver, 4.5 to 18 V</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="IN_A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="IN_B" type="input"/>
+        <pin num="5" name="OUT_B" type="output"/>
+        <pin num="6" name="VDD" type="power_in"/>
+        <pin num="7" name="OUT_A" type="output"/>
+        <pin num="8" name="NC" type="no_connect"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="lipotester">
+      <uri>/work/sch/lipotester.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="A1" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="A2" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="A2" pin="5" pinfunction="ADDR" pintype="input"/>
+      <node ref="A3" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="A4" pin="1" pinfunction="VDD" pintype="power_in"/>
+      <node ref="A5" pin="J1-1" pinfunction="3V3" pintype="power_out"/>
+      <node ref="A5" pin="J1-2" pinfunction="3V3" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="DS1" pin="1" pinfunction="VCC" pintype="power_in"/>
+      <node ref="J10" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="~{RESET}" pintype="input"/>
+      <node ref="U1" pin="16" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="A5" pin="J1-21" pinfunction="5V" pintype="power_in"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="3" name="/Controller, pulse limit and supply/BTN_DOWN" class="Default">
+      <node ref="A5" pin="J3-8" pinfunction="GPIO40" pintype="bidirectional"/>
+      <node ref="J8" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/Controller, pulse limit and supply/BTN_TEST" class="Default">
+      <node ref="A5" pin="J1-12" pinfunction="GPIO8" pintype="bidirectional"/>
+      <node ref="J7" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/Controller, pulse limit and supply/BTN_UP" class="Default">
+      <node ref="A5" pin="J3-9" pinfunction="GPIO39" pintype="bidirectional"/>
+      <node ref="J7" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/Controller, pulse limit and supply/FIRE" class="Default">
+      <node ref="A5" pin="J3-18" pinfunction="GPIO21" pintype="bidirectional"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="A" pintype="input"/>
+      <node ref="U2" pin="2" pinfunction="IN_A" pintype="input"/>
+    </net>
+    <net code="7" name="/Controller, pulse limit and supply/OLED_CLK" class="Default">
+      <node ref="A5" pin="J1-10" pinfunction="GPIO17" pintype="bidirectional"/>
+      <node ref="DS1" pin="4" pinfunction="CLK" pintype="input"/>
+      <node ref="J10" pin="4" pinfunction="Pin_4" pintype="passive"/>
+    </net>
+    <net code="8" name="/Controller, pulse limit and supply/OLED_CS" class="Default">
+      <node ref="A5" pin="J1-8" pinfunction="GPIO15" pintype="bidirectional"/>
+      <node ref="DS1" pin="5" pinfunction="~{CS}" pintype="input"/>
+      <node ref="J10" pin="5" pinfunction="Pin_5" pintype="passive"/>
+    </net>
+    <net code="9" name="/Controller, pulse limit and supply/OLED_DC" class="Default">
+      <node ref="A5" pin="J1-7" pinfunction="GPIO7" pintype="bidirectional"/>
+      <node ref="DS1" pin="6" pinfunction="DC" pintype="input"/>
+      <node ref="J10" pin="6" pinfunction="Pin_6" pintype="passive"/>
+    </net>
+    <net code="10" name="/Controller, pulse limit and supply/OLED_DIN" class="Default">
+      <node ref="A5" pin="J1-9" pinfunction="GPIO16" pintype="bidirectional"/>
+      <node ref="DS1" pin="3" pinfunction="DIN" pintype="input"/>
+      <node ref="J10" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    </net>
+    <net code="11" name="/Controller, pulse limit and supply/OLED_RST" class="Default">
+      <node ref="A5" pin="J1-6" pinfunction="GPIO6" pintype="bidirectional"/>
+      <node ref="DS1" pin="7" pinfunction="~{RST}" pintype="input"/>
+      <node ref="J10" pin="7" pinfunction="Pin_7" pintype="passive"/>
+    </net>
+    <net code="12" name="/Controller, pulse limit and supply/PULSE" class="Default">
+      <node ref="A5" pin="J3-7" pinfunction="GPIO41" pintype="bidirectional"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="~{B}" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="Q" pintype="output"/>
+      <node ref="U2" pin="4" pinfunction="IN_B" pintype="input"/>
+    </net>
+    <net code="13" name="/Controller, pulse limit and supply/TEMP" class="Default">
+      <node ref="A5" pin="J3-6" pinfunction="GPIO42" pintype="bidirectional"/>
+      <node ref="J9" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="DQ" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/Controller, pulse limit and supply/~{LOCKOUT}" class="Default">
+      <node ref="U1" pin="3" pinfunction="~{RESET}" pintype="input"/>
+      <node ref="U1" pin="9" pinfunction="~{Q}" pintype="output"/>
+    </net>
+    <net code="15" name="/Load plate, 18 A path/FUSED" class="Default">
+      <node ref="D1" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="A" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+    </net>
+    <net code="16" name="/Load plate, 18 A path/LOAD-" class="Default">
+      <node ref="Q1" pin="2" pinfunction="D" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/Load plate, 18 A path/MID" class="Default">
+      <node ref="Q1" pin="3" pinfunction="S" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="D" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="/Load plate, 18 A path/PACK+" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="+" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="/Load plate, 18 A path/PACK-" class="Default">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="-" pintype="passive"/>
+      <node ref="NT1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="NT2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="RS1" pin="4" pintype="passive"/>
+    </net>
+    <net code="20" name="/Load plate, 18 A path/SHUNT_HI" class="Default">
+      <node ref="Q2" pin="3" pinfunction="S" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="RS1" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="/Voltage and current measurement/I+" class="Default">
+      <node ref="A4" pin="9" pinfunction="A2" pintype="input"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="22" name="/Voltage and current measurement/I-" class="Default">
+      <node ref="A4" pin="10" pinfunction="A3" pintype="input"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="/Voltage and current measurement/S0" class="Default">
+      <node ref="A1" pin="8" pinfunction="A1" pintype="input"/>
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="/Voltage and current measurement/S1" class="Default">
+      <node ref="A1" pin="10" pinfunction="A3" pintype="input"/>
+      <node ref="A1" pin="7" pinfunction="A0" pintype="input"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="25" name="/Voltage and current measurement/S2" class="Default">
+      <node ref="A1" pin="9" pinfunction="A2" pintype="input"/>
+      <node ref="A2" pin="8" pinfunction="A1" pintype="input"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="/Voltage and current measurement/S3" class="Default">
+      <node ref="A2" pin="10" pinfunction="A3" pintype="input"/>
+      <node ref="A2" pin="7" pinfunction="A0" pintype="input"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="27" name="/Voltage and current measurement/S4" class="Default">
+      <node ref="A2" pin="9" pinfunction="A2" pintype="input"/>
+      <node ref="A3" pin="8" pinfunction="A1" pintype="input"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="28" name="/Voltage and current measurement/S5" class="Default">
+      <node ref="A3" pin="10" pinfunction="A3" pintype="input"/>
+      <node ref="A3" pin="7" pinfunction="A0" pintype="input"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="29" name="/Voltage and current measurement/S6" class="Default">
+      <node ref="A3" pin="9" pinfunction="A2" pintype="input"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="/Voltage and current measurement/TAP0" class="Default">
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="/Voltage and current measurement/TAP1" class="Default">
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="32" name="/Voltage and current measurement/TAP2" class="Default">
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="33" name="/Voltage and current measurement/TAP3" class="Default">
+      <node ref="J2" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="34" name="/Voltage and current measurement/TAP4" class="Default">
+      <node ref="J2" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="/Voltage and current measurement/TAP5" class="Default">
+      <node ref="J2" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="36" name="/Voltage and current measurement/TAP6" class="Default">
+      <node ref="J2" pin="7" pinfunction="Pin_7" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="GATE1" class="Default">
+      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="OUT_A" pintype="output"/>
+    </net>
+    <net code="38" name="GATE2" class="Default">
+      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="OUT_B" pintype="output"/>
+    </net>
+    <net code="39" name="GND" class="Default">
+      <node ref="A1" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="A1" pin="5" pinfunction="ADDR" pintype="input"/>
+      <node ref="A2" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="A3" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="A4" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="A5" pin="J1-22" pinfunction="GND" pintype="passive"/>
+      <node ref="A5" pin="J3-1" pinfunction="GND" pintype="passive"/>
+      <node ref="A5" pin="J3-21" pinfunction="GND" pintype="passive"/>
+      <node ref="A5" pin="J3-22" pinfunction="GND" pintype="passive"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="DS1" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="J10" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="NT3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="PS1" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="CX" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="A" pintype="input"/>
+      <node ref="U1" pin="15" pinfunction="CX" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="40" name="GND_LINK" class="Default">
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="NT2" pin="2" pinfunction="2" pintype="passive"/>
+      <node ref="NT3" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(C17-Pad1)" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="PS1" pin="3" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="43" name="Net-(Q1-G)" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(Q2-G)" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="45" name="Net-(U1A-RXCX)" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="RXCX" pintype="passive"/>
+    </net>
+    <net code="46" name="Net-(U1A-~{B})" class="Default">
+      <node ref="U1" pin="5" pinfunction="~{B}" pintype="input"/>
+      <node ref="U1" pin="7" pinfunction="~{Q}" pintype="output"/>
+    </net>
+    <net code="47" name="Net-(U1B-RXCX)" class="Default">
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="RXCX" pintype="passive"/>
+    </net>
+    <net code="48" name="PACK_DIV" class="Default">
+      <node ref="A4" pin="7" pinfunction="A0" pintype="input"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="49" name="PACK_S-" class="Default">
+      <node ref="A4" pin="8" pinfunction="A1" pintype="input"/>
+      <node ref="J6" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="NT1" pin="2" pinfunction="2" pintype="passive"/>
+    </net>
+    <net code="50" name="SCL" class="Default">
+      <node ref="A1" pin="3" pinfunction="SCL" pintype="input"/>
+      <node ref="A2" pin="3" pinfunction="SCL" pintype="input"/>
+      <node ref="A3" pin="3" pinfunction="SCL" pintype="input"/>
+      <node ref="A4" pin="3" pinfunction="SCL" pintype="input"/>
+      <node ref="A4" pin="5" pinfunction="ADDR" pintype="input"/>
+      <node ref="A5" pin="J1-5" pinfunction="GPIO5" pintype="bidirectional"/>
+      <node ref="R28" pin="2" pintype="passive"/>
+    </net>
+    <net code="51" name="SDA" class="Default">
+      <node ref="A1" pin="4" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="A2" pin="4" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="A3" pin="4" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="A3" pin="5" pinfunction="ADDR" pintype="input"/>
+      <node ref="A4" pin="4" pinfunction="SDA" pintype="bidirectional"/>
+      <node ref="A5" pin="J1-4" pinfunction="GPIO4" pintype="bidirectional"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+    </net>
+    <net code="52" name="SHUNT_S+" class="Default">
+      <node ref="J5" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="RS1" pin="2" pintype="passive"/>
+    </net>
+    <net code="53" name="SHUNT_S-" class="Default">
+      <node ref="J5" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+      <node ref="RS1" pin="3" pintype="passive"/>
+    </net>
+    <net code="54" name="VLOAD" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="K" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="PS1" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="55" name="unconnected-(A1-ALRT-Pad6)" class="Default">
+      <node ref="A1" pin="6" pinfunction="ALRT" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(A2-ALRT-Pad6)" class="Default">
+      <node ref="A2" pin="6" pinfunction="ALRT" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(A3-ALRT-Pad6)" class="Default">
+      <node ref="A3" pin="6" pinfunction="ALRT" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(A4-ALRT-Pad6)" class="Default">
+      <node ref="A4" pin="6" pinfunction="ALRT" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(A5-GPIO0-PadJ3-14)" class="Default">
+      <node ref="A5" pin="J3-14" pinfunction="GPIO0" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(A5-GPIO1-PadJ3-4)" class="Default">
+      <node ref="A5" pin="J3-4" pinfunction="GPIO1" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(A5-GPIO2-PadJ3-5)" class="Default">
+      <node ref="A5" pin="J3-5" pinfunction="GPIO2" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(A5-GPIO3-PadJ1-13)" class="Default">
+      <node ref="A5" pin="J1-13" pinfunction="GPIO3" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(A5-GPIO9-PadJ1-15)" class="Default">
+      <node ref="A5" pin="J1-15" pinfunction="GPIO9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(A5-GPIO10-PadJ1-16)" class="Default">
+      <node ref="A5" pin="J1-16" pinfunction="GPIO10" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(A5-GPIO11-PadJ1-17)" class="Default">
+      <node ref="A5" pin="J1-17" pinfunction="GPIO11" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(A5-GPIO12-PadJ1-18)" class="Default">
+      <node ref="A5" pin="J1-18" pinfunction="GPIO12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(A5-GPIO13-PadJ1-19)" class="Default">
+      <node ref="A5" pin="J1-19" pinfunction="GPIO13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(A5-GPIO14-PadJ1-20)" class="Default">
+      <node ref="A5" pin="J1-20" pinfunction="GPIO14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(A5-GPIO18-PadJ1-11)" class="Default">
+      <node ref="A5" pin="J1-11" pinfunction="GPIO18" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(A5-GPIO19-PadJ3-20)" class="Default">
+      <node ref="A5" pin="J3-20" pinfunction="GPIO19" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(A5-GPIO20-PadJ3-19)" class="Default">
+      <node ref="A5" pin="J3-19" pinfunction="GPIO20" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(A5-GPIO35-PadJ3-13)" class="Default">
+      <node ref="A5" pin="J3-13" pinfunction="GPIO35" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(A5-GPIO36-PadJ3-12)" class="Default">
+      <node ref="A5" pin="J3-12" pinfunction="GPIO36" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(A5-GPIO37-PadJ3-11)" class="Default">
+      <node ref="A5" pin="J3-11" pinfunction="GPIO37" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(A5-GPIO38-PadJ3-10)" class="Default">
+      <node ref="A5" pin="J3-10" pinfunction="GPIO38" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(A5-GPIO45-PadJ3-15)" class="Default">
+      <node ref="A5" pin="J3-15" pinfunction="GPIO45" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(A5-GPIO46-PadJ1-14)" class="Default">
+      <node ref="A5" pin="J1-14" pinfunction="GPIO46" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(A5-GPIO47-PadJ3-17)" class="Default">
+      <node ref="A5" pin="J3-17" pinfunction="GPIO47" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(A5-GPIO48-PadJ3-16)" class="Default">
+      <node ref="A5" pin="J3-16" pinfunction="GPIO48" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(A5-RST-PadJ1-3)" class="Default">
+      <node ref="A5" pin="J1-3" pinfunction="RST" pintype="input+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(A5-RX/GPIO44-PadJ3-3)" class="Default">
+      <node ref="A5" pin="J3-3" pinfunction="RX/GPIO44" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(A5-TX/GPIO43-PadJ3-2)" class="Default">
+      <node ref="A5" pin="J3-2" pinfunction="TX/GPIO43" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U1B-Q-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="Q" pintype="output+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U2-NC-Pad1)" class="Default">
+      <node ref="U2" pin="1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U2-NC-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

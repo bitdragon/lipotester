@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "lipotester")(type "KiCad")(uri "${KIPRJMOD}/lipotester.kicad_sym")(options "")(descr "Symbols of the LiPo tester"))
+)

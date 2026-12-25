@@ -77,7 +77,8 @@ Stop at the first `FAIL` and fix it before you go on. Switch the supply off befo
 | 9 | 24 V, limit 5 A | Measure the cold load resistor, `soak 100`, let it cool, measure again | PASS, multimeter value unchanged within 1% |
 
 - **Steps 4 to 6 are safe with a fault:** at a 0.3 A limit a stuck load heats the resistor with less than 1 W.
-- **Smaller supply:** if it cannot deliver 5 A, use 12 V in steps 7 and 8. The current is then about 2.4 A, which is still enough for the 5% verdict. Step 9 needs 24 V and 5 A to load the resistor as in the final tester.
+- **Supply:** the steps fit Wolf's KORAD U203 (0–30 V, 0–10 A). Use constant current as the limit. If the supply also has an overcurrent shutdown (OCP), keep it off for steps 5 and 6, because the pulses reach the 0.3 A limit on purpose. Check beforehand how its output is switched off quickly.
+- **A weaker supply also works:** with 12 V in steps 7 and 8 the current is about 2.4 A, which is still enough for the 5% verdict.
 - **Another resistor value:** `known 4.7` sets the value in mΩ for the verdict.
 - Step 8 closes phase 2. Send me its output and that of step 9.
 
@@ -87,7 +88,9 @@ Uncalibrated error, worst case: about 2%. That is 0.5% for each of the two shunt
 
 This is separate from the breadboard and does not hold up phase 2. It decides whether the fuse protects against two shorted MOSFETs.
 
-- **Source:** 18 A for up to 10 s. Either a bench supply in current limit at 18 A with only the fuse connected, or two 12 V lead batteries in series with all four load resistors in parallel, which gives about 19 to 20 A.
+- **Source:** two 12 V lead batteries in series with all four load resistors in parallel, which gives about 19 to 20 A for up to 10 s. The KORAD U203 is not enough: at 10 A, twice the rating, the fuse may take up to 4 minutes (UL limit in the datasheet), so that test says little about 18 A.
+- **Wiring:** battery plus, 30 A blade fuse (32 V) as backup, fuse under test, ammeter if it is rated for 20 A, resistors, battery minus. Keep the wire from battery plus to the backup fuse short and insulated: a car battery delivers several hundred amps into a short.
+- **Switching:** close and open the circuit at the resistor end, at least 1 m from the batteries, because of the spark and the hydrogen they can give off. Ventilate the room, and connect battery plus last.
 - **Do:** close the circuit, film the ammeter, and break the circuit by hand after 10 s if the fuse has not opened. Use a cable you can pull apart quickly, wear safety glasses, and keep the resistors on metal.
 - **Pass:** the fuse opens within 10 s. By then each load resistor has taken about 1 kJ and is roughly 80 K warmer. The 10 s are my limit from that estimate, not a datasheet value.
 - **Fail:** no pack gets connected, and I look for a faster fuse.
