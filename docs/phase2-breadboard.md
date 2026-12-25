@@ -56,7 +56,7 @@ arduino-cli compile --profile esp32s3 --upload --port /dev/ttyUSB0 firmware/phas
 arduino-cli monitor --port /dev/ttyUSB0 --config baudrate=115200
 ```
 
-The port can also be `/dev/ttyACM0`; `arduino-cli board list` shows it.
+In CLion, use the `flash` target instead, see the [README](../README.md#clion). The port can also be `/dev/ttyACM0`; `arduino-cli board list` shows it.
 
 Each `r` pulse lasts 10 ms. The firmware refuses it if current flows at rest or the one-shot is still high. After every pulse it checks that MOSFET 1 is off, that the one-shot took 13 to 18 ms, and, during the lockout, that MOSFET 2 blocks. The first fault stops the series.
 
@@ -104,4 +104,4 @@ The [fuse datasheet](https://www.mouser.com/datasheet/2/240/KLKD_Datasheet-33115
 
 ## What is tested so far
 
-`make -C test` runs the measurement and all refusal cases against a simulated circuit, including the CD74HC4538 at pin level. The firmware compiles for the ESP32-S3. Nothing has run on real hardware yet.
+`ctest` ([README](../README.md)) runs the measurement and all refusal cases against a simulated circuit, including the CD74HC4538 at pin level. The firmware compiles for the ESP32-S3. Nothing has run on real hardware yet.

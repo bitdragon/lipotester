@@ -1,4 +1,6 @@
-/test/test_bench
+/build/
+/cmake-build-*/
+/.idea/
 /firmware/*/build/
 /hardware/schematic/*-backups/
 /hardware/schematic/*.kicad_prl
