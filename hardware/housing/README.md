@@ -11,6 +11,9 @@ pip install trimesh manifold3d
 
 Open `lipotester_housing.scad` in OpenSCAD for the assembly; `explode=70` lifts the lid.
 
+`viewer/` holds an interactive 3D page. `python3 viewer/export.py` writes its `model.json`, then
+`python3 -m http.server -d viewer` serves it at http://localhost:8000.
+
 ## Layout
 
 - **Base:** load plate at the back, fuse block at the front next to the QS8, so the unfused wire is short.
