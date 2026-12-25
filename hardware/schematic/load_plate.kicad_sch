@@ -1,0 +1,2092 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f5f7c748-f714-562d-978a-0258518ac298")
+	(paper "A4")
+	(title_block
+		(title "Load plate, 18 A path")
+		(date "2026-12-25")
+		(rev "0.1 draft")
+		(company "LiPo tester")
+		(comment 1 "Draft until the breadboard results are in")
+	)
+	(lib_symbols
+		(symbol "lipotester:D_Schottky_Dual_CommonCathode_AKA_Parallel"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky_Dual_CommonCathode_AKA_Parallel"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Dual Schottky diode, common anode on pin 1"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Schottky_Dual_CommonCathode_AKA_Parallel_0_1"
+				(polyline
+					(pts
+						(xy -2.54 3.81) (xy 0 2.54) (xy -2.54 1.27) (xy -2.54 3.81) (xy -2.54 3.81) (xy -2.54 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy 0 -2.54) (xy -2.54 -3.81) (xy -2.54 -1.27) (xy -2.54 -1.27) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 1.27 -2.54) (xy 1.27 2.54) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 3.556) (xy 0.508 3.81) (xy 0 3.81) (xy 0 1.27) (xy -0.508 1.27) (xy -0.508 1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -1.524) (xy 0.508 -1.27) (xy 0 -1.27) (xy 0 -3.81) (xy -0.508 -3.81) (xy -0.508 -3.556)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:QS8_Male"
+			(pin_names (offset 0.762))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "QS8_Male" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "QS8 anti-spark connector, male" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(symbol "QS8_Male_1_1"
+				(rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+				(pin passive line (at 10.16 2.54 180) (length 5.08) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 10.16 -2.54 180) (length 5.08) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:Q_NMOS_GDS"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NMOS_GDS"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "N-MOSFET transistor, gate/drain/source"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Q_NMOS_GDS_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GDS_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:R_Shunt"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at -2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Shunt"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Shunt resistor with Kelvin connections"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res shunt resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*Shunt*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Shunt_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Shunt_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 2.54 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -2.54 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "lipotester:Screw_Terminal_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Screw_Terminal_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction (at 43.18 40.64) (diameter 0) (color 0 0 0 0) (uuid "e8af4118-fb90-5c5d-86ca-11cabfe7e59b"))
+	(junction (at 71.12 40.64) (diameter 0) (color 0 0 0 0) (uuid "b51c6f89-3d2c-56c7-84ff-de585149b239"))
+	(junction (at 96.52 40.64) (diameter 0) (color 0 0 0 0) (uuid "74bf10f5-78f1-5ad3-971c-08aefde05d0e"))
+	(junction (at 96.52 147.32) (diameter 0) (color 0 0 0 0) (uuid "b7058aaa-3a99-5d64-9ae0-bf01bc26f23e"))
+	(junction (at 116.84 40.64) (diameter 0) (color 0 0 0 0) (uuid "2c61a419-fcf3-58b6-ba54-9fe6983d2e71"))
+	(junction (at 127 40.64) (diameter 0) (color 0 0 0 0) (uuid "03d37ed2-3ca8-5805-9a99-2cb1e05e47f0"))
+	(junction (at 127 63.5) (diameter 0) (color 0 0 0 0) (uuid "006cb886-c294-55e9-b72f-62968c9b2c4e"))
+	(junction (at 132.08 63.5) (diameter 0) (color 0 0 0 0) (uuid "36f25bcf-5b1e-5a27-a0bf-d28b9d91c617"))
+	(junction (at 132.08 88.9) (diameter 0) (color 0 0 0 0) (uuid "7f3e5864-3e85-5778-b77d-52fc022dcc63"))
+	(junction (at 132.08 93.98) (diameter 0) (color 0 0 0 0) (uuid "978acd25-2aa6-5c39-a34a-422ed737b36c"))
+	(junction (at 132.08 114.3) (diameter 0) (color 0 0 0 0) (uuid "fe0121b1-d1ef-51fa-a25b-83a2516b674a"))
+	(junction (at 137.16 40.64) (diameter 0) (color 0 0 0 0) (uuid "8fe456f2-7678-5c0f-9cde-ebdd831b7686"))
+	(junction (at 137.16 63.5) (diameter 0) (color 0 0 0 0) (uuid "ed97de53-7648-55d2-bcee-e9cb6b264f61"))
+	(junction (at 147.32 40.64) (diameter 0) (color 0 0 0 0) (uuid "c618e42a-0ffa-55ca-983c-eff7b85d48f2"))
+	(junction (at 152.4 78.74) (diameter 0) (color 0 0 0 0) (uuid "94f2b874-d540-5916-80c3-a14aa1a88565"))
+	(junction (at 152.4 104.14) (diameter 0) (color 0 0 0 0) (uuid "f3209130-7b7d-5e7e-87ba-daf873a47fb2"))
+	(junction (at 198.12 22.86) (diameter 0) (color 0 0 0 0) (uuid "df91d312-75be-5b5a-83cb-6cd71e8d6874"))
+	(junction (at 198.12 25.4) (diameter 0) (color 0 0 0 0) (uuid "9d093e48-e35a-58fe-ab2d-a538059ea24b"))
+	(junction (at 198.12 40.64) (diameter 0) (color 0 0 0 0) (uuid "986d2c83-07f1-51eb-9b37-d0d6c0dfbb1d"))
+	(junction (at 198.12 43.18) (diameter 0) (color 0 0 0 0) (uuid "c56ed9eb-24c6-5aff-9e78-e377ced8ffa5"))
+	(junction (at 198.12 78.74) (diameter 0) (color 0 0 0 0) (uuid "5834faae-e462-55ff-9a05-6a856313bc45"))
+	(junction (at 198.12 81.28) (diameter 0) (color 0 0 0 0) (uuid "03a6d591-6bb0-5bb0-861c-2e84f08533e1"))
+	(junction (at 198.12 127) (diameter 0) (color 0 0 0 0) (uuid "19116da5-b76c-5806-ad8a-820cd290ef84"))
+	(junction (at 198.12 129.54) (diameter 0) (color 0 0 0 0) (uuid "2b94284a-a5a5-5c21-8776-18677dcce8ec"))
+	(wire (pts (xy 33.02 43.18) (xy 43.18 43.18)) (stroke (width 0) (type default)) (uuid "ff622067-972d-5a9a-9f56-7d0aafa06609"))
+	(wire (pts (xy 33.02 48.26) (xy 38.1 48.26)) (stroke (width 0) (type default)) (uuid "8eeb295b-b505-5dba-abfe-2a2f3586a5f3"))
+	(wire (pts (xy 38.1 48.26) (xy 38.1 147.32)) (stroke (width 0) (type default)) (uuid "1344e998-93a6-5e7a-bc2b-d8596698bf2a"))
+	(wire (pts (xy 38.1 147.32) (xy 60.96 147.32)) (stroke (width 0) (type default)) (uuid "b22d08d4-7c4b-5046-b4b0-f6afdabb3480"))
+	(wire (pts (xy 43.18 22.86) (xy 43.18 40.64)) (stroke (width 0) (type default)) (uuid "ebff2c5a-278e-59b5-9b02-173007decd8e"))
+	(wire (pts (xy 43.18 22.86) (xy 60.96 22.86)) (stroke (width 0) (type default)) (uuid "084d939f-1177-5830-9655-f5cd48010f21"))
+	(wire (pts (xy 43.18 40.64) (xy 43.18 43.18)) (stroke (width 0) (type default)) (uuid "530c5ec4-86c6-5170-9a71-c7faa003e183"))
+	(wire (pts (xy 43.18 40.64) (xy 45.72 40.64)) (stroke (width 0) (type default)) (uuid "ef554926-2ab4-5db6-b9a3-879a19691ba5"))
+	(wire (pts (xy 45.72 40.64) (xy 55.88 40.64)) (stroke (width 0) (type default)) (uuid "acede7ad-ca4c-5e15-a53c-bd3499a5528e"))
+	(wire (pts (xy 60.96 147.32) (xy 96.52 147.32)) (stroke (width 0) (type default)) (uuid "7a6bd61c-a7e3-5322-b59f-a130fbdb288f"))
+	(wire (pts (xy 63.5 40.64) (xy 64.77 40.64)) (stroke (width 0) (type default)) (uuid "05987953-1abf-5111-8a60-fe07fa815ff5"))
+	(wire (pts (xy 64.77 40.64) (xy 71.12 40.64)) (stroke (width 0) (type default)) (uuid "7beaf2a3-28da-59d0-8f98-ca045a671b42"))
+	(wire (pts (xy 68.58 22.86) (xy 198.12 22.86)) (stroke (width 0) (type default)) (uuid "1fa5eb23-4d0f-508e-8ccb-b83c48ee4b1a"))
+	(wire (pts (xy 71.12 38.1) (xy 71.12 40.64)) (stroke (width 0) (type default)) (uuid "98e305a3-6699-58fc-bb39-f92f7f95a7ba"))
+	(wire (pts (xy 71.12 38.1) (xy 76.2 38.1)) (stroke (width 0) (type default)) (uuid "c99a3c59-f9bf-5ef2-a363-4f137dc5d403"))
+	(wire (pts (xy 71.12 40.64) (xy 71.12 43.18)) (stroke (width 0) (type default)) (uuid "8f6636d9-3c56-5d30-9cb1-cdf75a791353"))
+	(wire (pts (xy 71.12 43.18) (xy 76.2 43.18)) (stroke (width 0) (type default)) (uuid "eb15755d-034f-59c5-9aeb-644bbf6bc376"))
+	(wire (pts (xy 86.36 40.64) (xy 96.52 40.64)) (stroke (width 0) (type default)) (uuid "c82e0b43-9c15-5b4d-bfd3-f41338815ab5"))
+	(wire (pts (xy 96.52 40.64) (xy 96.52 52.07)) (stroke (width 0) (type default)) (uuid "2ec135c6-2c2e-56fa-aaf7-8c33e49cb289"))
+	(wire (pts (xy 96.52 40.64) (xy 116.84 40.64)) (stroke (width 0) (type default)) (uuid "063309ac-a00e-5a43-80ec-def6d071cb88"))
+	(wire (pts (xy 96.52 59.69) (xy 96.52 147.32)) (stroke (width 0) (type default)) (uuid "d1a4d390-f466-545d-8f34-9d84366f4816"))
+	(wire (pts (xy 96.52 147.32) (xy 132.08 147.32)) (stroke (width 0) (type default)) (uuid "c4820c3a-76be-5f87-945e-1243bb170bdf"))
+	(wire (pts (xy 106.68 93.98) (xy 106.68 99.06)) (stroke (width 0) (type default)) (uuid "ffd1b626-7820-598c-a3cb-ab0226b6f6a5"))
+	(wire (pts (xy 106.68 93.98) (xy 132.08 93.98)) (stroke (width 0) (type default)) (uuid "0e587a63-2d43-5556-8829-1878b3be791b"))
+	(wire (pts (xy 106.68 106.68) (xy 106.68 114.3)) (stroke (width 0) (type default)) (uuid "ad26b330-3436-5e14-8ad1-d7a572b44b0a"))
+	(wire (pts (xy 106.68 114.3) (xy 132.08 114.3)) (stroke (width 0) (type default)) (uuid "5923721d-b630-55af-a801-5f791f59b8e1"))
+	(wire (pts (xy 116.84 40.64) (xy 116.84 48.26)) (stroke (width 0) (type default)) (uuid "631e77d9-2269-5576-8710-04a8813c66fa"))
+	(wire (pts (xy 116.84 40.64) (xy 127 40.64)) (stroke (width 0) (type default)) (uuid "89d78178-6146-57a8-b02e-38d4cf71b302"))
+	(wire (pts (xy 116.84 55.88) (xy 116.84 63.5)) (stroke (width 0) (type default)) (uuid "89082f97-36ac-55c7-be76-b44a999dde6e"))
+	(wire (pts (xy 116.84 63.5) (xy 127 63.5)) (stroke (width 0) (type default)) (uuid "3d0dcfd3-db5d-5f03-af9f-c77e776a2033"))
+	(wire (pts (xy 127 40.64) (xy 127 48.26)) (stroke (width 0) (type default)) (uuid "6da8ea0b-a507-5a24-a155-c813bb553db6"))
+	(wire (pts (xy 127 40.64) (xy 137.16 40.64)) (stroke (width 0) (type default)) (uuid "3dc43eea-534e-5636-8eb9-f637e19e327b"))
+	(wire (pts (xy 127 55.88) (xy 127 63.5)) (stroke (width 0) (type default)) (uuid "fc7d75e3-2668-5eaf-9d29-85820cba4f1d"))
+	(wire (pts (xy 127 63.5) (xy 132.08 63.5)) (stroke (width 0) (type default)) (uuid "bb66bb71-25c0-5759-ab48-217b1dd24af5"))
+	(wire (pts (xy 132.08 63.5) (xy 132.08 68.58)) (stroke (width 0) (type default)) (uuid "7c2a08d0-b56a-58ef-b3d2-8bcf39c68b09"))
+	(wire (pts (xy 132.08 63.5) (xy 137.16 63.5)) (stroke (width 0) (type default)) (uuid "9aa7a83c-de84-5c6e-9f42-1b373e75cf13"))
+	(wire (pts (xy 132.08 68.58) (xy 132.08 73.66)) (stroke (width 0) (type default)) (uuid "382a5c2d-b89c-5c6a-89c8-f07d453f8813"))
+	(wire (pts (xy 132.08 83.82) (xy 132.08 88.9)) (stroke (width 0) (type default)) (uuid "ff2defdb-73ac-526b-8fe4-8f628c93bf8c"))
+	(wire (pts (xy 132.08 88.9) (xy 132.08 93.98)) (stroke (width 0) (type default)) (uuid "2284fa8e-dfef-5a72-b25c-48727b4ae494"))
+	(wire (pts (xy 132.08 88.9) (xy 152.4 88.9)) (stroke (width 0) (type default)) (uuid "2d5b8118-276b-5cf8-86a3-8d21be1f1c68"))
+	(wire (pts (xy 132.08 93.98) (xy 132.08 96.52)) (stroke (width 0) (type default)) (uuid "c0424def-8a27-517a-90a0-3367ac0fe617"))
+	(wire (pts (xy 132.08 96.52) (xy 132.08 99.06)) (stroke (width 0) (type default)) (uuid "59f3ef98-c098-5286-adb4-f978ee2e1861"))
+	(wire (pts (xy 132.08 109.22) (xy 132.08 114.3)) (stroke (width 0) (type default)) (uuid "dd8bb679-397b-53b0-9148-ffc839bc973d"))
+	(wire (pts (xy 132.08 114.3) (xy 132.08 119.38)) (stroke (width 0) (type default)) (uuid "92263c74-bf47-52bb-b922-fb8685ebee1e"))
+	(wire (pts (xy 132.08 114.3) (xy 152.4 114.3)) (stroke (width 0) (type default)) (uuid "ebd07227-cd7a-5891-b0d1-f448982957ed"))
+	(wire (pts (xy 132.08 119.38) (xy 132.08 124.46)) (stroke (width 0) (type default)) (uuid "6adf365a-b6ec-5110-9af1-3223a7588b7d"))
+	(wire (pts (xy 132.08 134.62) (xy 132.08 147.32)) (stroke (width 0) (type default)) (uuid "4203a725-faed-57b0-8230-932138f84915"))
+	(wire (pts (xy 134.62 127) (xy 198.12 127)) (stroke (width 0) (type default)) (uuid "5e6e8dd1-d051-5819-8bda-d5fb0b4d0e19"))
+	(wire (pts (xy 134.62 132.08) (xy 187.96 132.08)) (stroke (width 0) (type default)) (uuid "3e7ed484-26bf-5721-b1fc-0058bd57626b"))
+	(wire (pts (xy 137.16 40.64) (xy 137.16 48.26)) (stroke (width 0) (type default)) (uuid "5d17e1de-9cda-55ee-a742-f8c11a479c10"))
+	(wire (pts (xy 137.16 40.64) (xy 147.32 40.64)) (stroke (width 0) (type default)) (uuid "e18b2951-08e3-5c3e-b9a1-7bd0147fcdd9"))
+	(wire (pts (xy 137.16 55.88) (xy 137.16 63.5)) (stroke (width 0) (type default)) (uuid "69cff638-c732-551f-8dc5-d68025b022a4"))
+	(wire (pts (xy 137.16 63.5) (xy 147.32 63.5)) (stroke (width 0) (type default)) (uuid "4827f3c6-4968-540e-8ae5-e03457a48fde"))
+	(wire (pts (xy 139.7 78.74) (xy 152.4 78.74)) (stroke (width 0) (type default)) (uuid "7adfc541-8922-5ef1-9e71-8af28afecf69"))
+	(wire (pts (xy 139.7 104.14) (xy 152.4 104.14)) (stroke (width 0) (type default)) (uuid "9a625c14-da83-51a2-b04a-021b6295347a"))
+	(wire (pts (xy 147.32 40.64) (xy 147.32 48.26)) (stroke (width 0) (type default)) (uuid "7d153f37-bef9-5a58-b12e-31fa8bc41eea"))
+	(wire (pts (xy 147.32 40.64) (xy 193.04 40.64)) (stroke (width 0) (type default)) (uuid "03d6a40a-9aea-5e31-833d-270b5e2843da"))
+	(wire (pts (xy 147.32 55.88) (xy 147.32 63.5)) (stroke (width 0) (type default)) (uuid "e24ee484-ef49-531d-b9e8-d39ddfdeac32"))
+	(wire (pts (xy 152.4 78.74) (xy 152.4 81.28)) (stroke (width 0) (type default)) (uuid "6f1ebbeb-8380-5aba-bb2b-8136c694c462"))
+	(wire (pts (xy 152.4 78.74) (xy 162.56 78.74)) (stroke (width 0) (type default)) (uuid "7fc2b6fc-d9c4-5751-ae07-aa718e2c5407"))
+	(wire (pts (xy 152.4 104.14) (xy 152.4 106.68)) (stroke (width 0) (type default)) (uuid "c51add73-514f-56ea-ba87-7928abebb5f6"))
+	(wire (pts (xy 152.4 104.14) (xy 162.56 104.14)) (stroke (width 0) (type default)) (uuid "eddba9d8-325e-5333-9cb5-6a6c2213cc80"))
+	(wire (pts (xy 167.64 25.4) (xy 175.26 25.4)) (stroke (width 0) (type default)) (uuid "f57b6d7d-3358-5054-b135-86176c932bac"))
+	(wire (pts (xy 167.64 45.72) (xy 175.26 45.72)) (stroke (width 0) (type default)) (uuid "f0359a47-cefc-5f38-83e0-48f6aa158b7c"))
+	(wire (pts (xy 170.18 78.74) (xy 198.12 78.74)) (stroke (width 0) (type default)) (uuid "4b08f8c3-8eff-5f4e-b56c-70fc3d2d22a9"))
+	(wire (pts (xy 170.18 104.14) (xy 187.96 104.14)) (stroke (width 0) (type default)) (uuid "dbb16f00-9db3-5a8a-a1dd-91be8979704a"))
+	(wire (pts (xy 180.34 25.4) (xy 198.12 25.4)) (stroke (width 0) (type default)) (uuid "9e62b3ba-79f4-5f37-ba33-86fcc165e30f"))
+	(wire (pts (xy 180.34 45.72) (xy 187.96 45.72)) (stroke (width 0) (type default)) (uuid "85a0e1df-046f-5e16-b476-61bf2d23d189"))
+	(wire (pts (xy 187.96 43.18) (xy 187.96 45.72)) (stroke (width 0) (type default)) (uuid "5adc4ba2-4995-586e-a04e-083326ec2abf"))
+	(wire (pts (xy 187.96 43.18) (xy 198.12 43.18)) (stroke (width 0) (type default)) (uuid "9911fadc-6b07-5743-bdeb-8a742e335c61"))
+	(wire (pts (xy 187.96 81.28) (xy 187.96 104.14)) (stroke (width 0) (type default)) (uuid "04ac1675-1f63-5d54-9de9-2fa149695dd5"))
+	(wire (pts (xy 187.96 81.28) (xy 198.12 81.28)) (stroke (width 0) (type default)) (uuid "4dcbde5a-3682-5f56-8331-6d6795ea64b9"))
+	(wire (pts (xy 187.96 129.54) (xy 187.96 132.08)) (stroke (width 0) (type default)) (uuid "6f1f9b40-45a0-58ae-936e-719c339a2ca9"))
+	(wire (pts (xy 187.96 129.54) (xy 198.12 129.54)) (stroke (width 0) (type default)) (uuid "f27b357b-5512-55e2-8794-b38e418a8f7d"))
+	(wire (pts (xy 193.04 40.64) (xy 198.12 40.64)) (stroke (width 0) (type default)) (uuid "98ebe40d-b9b4-5ff3-8edd-eb891d762918"))
+	(wire (pts (xy 198.12 17.78) (xy 198.12 22.86)) (stroke (width 0) (type default)) (uuid "64468c13-7895-5f3a-bcd2-5a32bec6e326"))
+	(wire (pts (xy 198.12 22.86) (xy 213.36 22.86)) (stroke (width 0) (type default)) (uuid "7ab12218-eaeb-577e-aa37-cc50b5559875"))
+	(wire (pts (xy 198.12 25.4) (xy 198.12 30.48)) (stroke (width 0) (type default)) (uuid "424794df-d836-5b13-b351-926d5b579525"))
+	(wire (pts (xy 198.12 25.4) (xy 213.36 25.4)) (stroke (width 0) (type default)) (uuid "0a3cc2b9-ac5a-5462-8439-731c0996dad7"))
+	(wire (pts (xy 198.12 35.56) (xy 198.12 40.64)) (stroke (width 0) (type default)) (uuid "81b42f6b-97d3-54b9-994c-cc5afdf49b3f"))
+	(wire (pts (xy 198.12 40.64) (xy 213.36 40.64)) (stroke (width 0) (type default)) (uuid "0d046a50-04ae-586c-9e23-0c30df258224"))
+	(wire (pts (xy 198.12 43.18) (xy 198.12 48.26)) (stroke (width 0) (type default)) (uuid "1fafebd4-3e52-5efe-a2b2-5195d3835ae2"))
+	(wire (pts (xy 198.12 43.18) (xy 213.36 43.18)) (stroke (width 0) (type default)) (uuid "97361187-4f54-5ba4-a670-9abda54094fe"))
+	(wire (pts (xy 198.12 73.66) (xy 198.12 78.74)) (stroke (width 0) (type default)) (uuid "3fa5ba1e-c9b0-5e5f-b170-26feb1942377"))
+	(wire (pts (xy 198.12 78.74) (xy 213.36 78.74)) (stroke (width 0) (type default)) (uuid "c7703112-26ef-5908-86ac-779dc23097ff"))
+	(wire (pts (xy 198.12 81.28) (xy 198.12 86.36)) (stroke (width 0) (type default)) (uuid "e7a1e115-d92e-53ea-bd43-121f246e8e6d"))
+	(wire (pts (xy 198.12 81.28) (xy 213.36 81.28)) (stroke (width 0) (type default)) (uuid "e782d2a2-3a22-5d5b-bfa3-af52790de80e"))
+	(wire (pts (xy 198.12 121.92) (xy 198.12 127)) (stroke (width 0) (type default)) (uuid "775d2320-5dac-5113-8785-eee52d50bea9"))
+	(wire (pts (xy 198.12 127) (xy 213.36 127)) (stroke (width 0) (type default)) (uuid "d777c1c0-e537-5c39-bd7a-25a169469d8d"))
+	(wire (pts (xy 198.12 129.54) (xy 198.12 134.62)) (stroke (width 0) (type default)) (uuid "4f51f32d-2472-5493-b87b-7f8aae1eb12c"))
+	(wire (pts (xy 198.12 129.54) (xy 213.36 129.54)) (stroke (width 0) (type default)) (uuid "92115574-5f65-5653-88b6-2fa857b358dd"))
+	(symbol
+		(lib_id "lipotester:QS8_Male")
+		(at 22.86 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "38b1807d-a549-57e2-bba8-2b0f86e22c9a")
+		(property "Reference" "J1" (at 17.78 36.576 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "QS8 male" (at 17.78 38.862 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "QS8-S" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Hobby shop" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Housing" (at 22.86 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "61f4709b-68e7-579d-bb09-54e76ed5ffac"))
+		(pin "2" (uuid "0a32ff6b-1308-5c98-959c-59f48affdab4"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "J1") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:Fuse")
+		(at 59.69 40.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "07a24fb5-1873-5674-a082-b054de0a7eaa")
+		(property "Reference" "F1" (at 59.69 38.1 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "5 A, 600 V DC" (at 59.69 43.18 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "KLKD005.T" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Littelfuse" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "In fuse block Eaton BMM603-1SQ (DigiKey)" (at 59.69 40.64 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "9d43a2fd-f1a8-5e98-aa9c-50ed04bddd61"))
+		(pin "2" (uuid "d9abc459-bbb8-544a-a075-d1f42303bf55"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "F1") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:D_Schottky_Dual_CommonCathode_AKA_Parallel")
+		(at 81.28 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1902e59b-18f8-5471-bd7a-0d752372ee73")
+		(property "Reference" "D1" (at 81.28 32.512 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "STPS30H100CT" (at 81.28 34.544 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "STPS30H100CT" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "STMicroelectronics" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "DigiKey" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "Tab is VLOAD" (at 81.28 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "1f61beff-aa56-5085-b4f8-de62ab09bcb2"))
+		(pin "3" (uuid "0f2bea82-1fc4-559c-8b6d-b708ba3dac00"))
+		(pin "2" (uuid "c370d68c-915c-514b-a040-0db00fa233b4"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "D1") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:D_Zener")
+		(at 96.52 55.88 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b879f860-68dd-5bc6-8bc2-06119bb1e666")
+		(property "Reference" "D2" (at 99.568 54.737 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "P6KE33A" (at 99.568 57.023 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "P6KE33A" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Littelfuse" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "Unidirectional TVS, band to VLOAD" (at 96.52 55.88 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "98eac778-a669-5566-ac58-cc70bb4f0ea3"))
+		(pin "2" (uuid "8625c0c5-d19e-5cd6-a7ab-67ed492f88fd"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "D2") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 116.84 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d79dcde1-69c2-5a90-b4c4-ebff4fb2d4cb")
+		(property "Reference" "R1" (at 118.364 51.054 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4R7" (at 118.364 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "HS25 4R7 J" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Arcol / Ohmite" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "DigiKey" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "25 W, pulsed only" (at 116.84 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "cafd01b4-4d86-52be-95ed-5935d20e0060"))
+		(pin "2" (uuid "52835437-bc9a-5978-97b0-b50d1f3173d1"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R1") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 127 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "efdb65a2-997e-5511-be2f-d477ab854d9f")
+		(property "Reference" "R2" (at 128.524 51.054 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4R7" (at 128.524 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "HS25 4R7 J" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Arcol / Ohmite" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "DigiKey" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "25 W, pulsed only" (at 127 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "da0e8813-46e0-56aa-9366-ddbe4b83e72d"))
+		(pin "2" (uuid "3a5b927d-d7e4-5c08-9aa2-5a2d73f56404"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R2") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 137.16 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "27f8912d-61e0-584f-a7b5-40abcf404694")
+		(property "Reference" "R3" (at 138.684 51.054 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4R7" (at 138.684 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "HS25 4R7 J" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Arcol / Ohmite" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "DigiKey" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "25 W, pulsed only" (at 137.16 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f98d118f-dd37-55aa-b5a7-7f395f805da8"))
+		(pin "2" (uuid "df289ddb-1318-5b89-bdbb-ba5056d91710"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R3") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 147.32 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4757d9e-10ff-59fa-b9a1-320287ceda1b")
+		(property "Reference" "R4" (at 148.844 51.054 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4R7" (at 148.844 53.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "HS25 4R7 J" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Arcol / Ohmite" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "DigiKey" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "25 W, pulsed only" (at 147.32 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "f0d6b467-0526-562b-8130-e44f4fee4c4f"))
+		(pin "2" (uuid "bc4ffbcd-e57c-5488-b298-e4c9dd09f2c8"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R4") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:Q_NMOS_GDS")
+		(at 134.62 78.74 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a34cb4e8-649d-5088-b53f-ff4f3f7ae807")
+		(property "Reference" "Q1" (at 128.524 77.47 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "CSD18532KCS" (at 128.524 80.01 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CSD18532KCS" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Texas Instruments" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "Tab is the drain: keep Q1, Q2 and D1 insulated from each other" (at 134.62 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3e9f9a2c-6ebc-51bb-aafd-14ef58b6ffd6"))
+		(pin "2" (uuid "e2ad31c8-734c-53ed-99ce-78f925d30ce0"))
+		(pin "3" (uuid "0c93804a-63d7-51ec-bf5c-9d211b7a9d5e"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "Q1") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 152.4 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9576f1b3-13ec-5409-a291-450f2a546929")
+		(property "Reference" "R6" (at 155.194 83.947 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10k" (at 155.194 86.233 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "MFR-25FBF52-10K" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5cc23cbf-d7e0-5623-a573-0875c4eff1c5"))
+		(pin "2" (uuid "89056db9-3d09-52a5-87c7-d775d7aa91ba"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R6") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 166.37 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5de47bca-5036-5be3-b854-223568ec888c")
+		(property "Reference" "R5" (at 166.37 76.2 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "47R5" (at 166.37 81.28 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "MFR-25FBF52-47R5" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 166.37 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "3ec1bdde-ba54-5e27-9217-8019c49f8db6"))
+		(pin "2" (uuid "98f826d8-1ac0-50a0-8012-279042ce39b6"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R5") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:Q_NMOS_GDS")
+		(at 134.62 104.14 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f130c0ea-069a-57bb-b0a7-64ebd6e7f6fe")
+		(property "Reference" "Q2" (at 128.524 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "CSD18532KCS" (at 128.524 105.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "CSD18532KCS" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Texas Instruments" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "Tab is the drain: keep Q1, Q2 and D1 insulated from each other" (at 134.62 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "15bfe73b-b58d-50b6-837d-bd256c3cf3bd"))
+		(pin "2" (uuid "abba3dad-2606-5d45-9fcf-8aed6f708508"))
+		(pin "3" (uuid "ce22bde8-825b-5136-b37a-43524ee7c228"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "Q2") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 152.4 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ccdad706-3a4c-5708-9766-2bfde2490dea")
+		(property "Reference" "R8" (at 155.194 109.347 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10k" (at 155.194 111.633 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "MFR-25FBF52-10K" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 152.4 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "ac390c08-e029-5217-9e65-5bcdfa6ab098"))
+		(pin "2" (uuid "f4538f56-3f2e-5cca-9cb9-2941f6ce60f1"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R8") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 166.37 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "019c8d05-a0b5-5d2e-be59-f4e2d965990c")
+		(property "Reference" "R7" (at 166.37 101.6 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "47R5" (at 166.37 106.68 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "MFR-25FBF52-47R5" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 166.37 104.14 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6c063d1a-6f07-50f9-9b55-688870dea7c2"))
+		(pin "2" (uuid "3bcc93fc-c5a0-5056-808e-89a20915a62c"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R7") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R")
+		(at 106.68 102.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a8d180cf-f530-59c6-8d8b-cb15ce698a46")
+		(property "Reference" "R9" (at 109.474 101.727 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10k" (at 109.474 104.013 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "MFR-25FBF52-10K" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "R9 keeps MID down during the self-check" (at 106.68 102.87 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6e7833fd-5d8a-5841-93fc-58dbd40134b1"))
+		(pin "2" (uuid "fde590d7-e07d-5179-9165-17708e7345c1"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R9") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:R_Shunt")
+		(at 132.08 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6b56f7bb-3750-55cc-9349-a81d80633c93")
+		(property "Reference" "RS1" (at 129.286 128.397 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "0R01 0.5%" (at 129.286 130.683 0) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "PBV-R010-F1-0.5" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Isabellenhuette" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "DigiKey" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "Pins 1/4 current, 2/3 sense in this symbol. Check against the datasheet drawing" (at 132.08 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "73b8d241-279d-5d0a-bb62-5c17a5bcd6e4"))
+		(pin "4" (uuid "767b6882-103b-598d-93c6-943699650848"))
+		(pin "2" (uuid "72291852-69ae-5b6a-bc4f-f2a32daf5bbf"))
+		(pin "3" (uuid "d597f96f-aa40-5a11-9125-f3b04b1f9c4e"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "RS1") (unit 1))))
+	)
+	(label "LOAD-" (at 132.08 68.58 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "42e296cb-571c-5173-aa19-0b056a530b3a"))
+	(label "MID" (at 132.08 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3f36be9b-152a-5853-9c85-fcbadf4431e3"))
+	(label "SHUNT_HI" (at 132.08 119.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1c4f6d0a-7c2b-520f-abb5-9874106a16e9"))
+	(label "PACK-" (at 60.96 147.32 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7ed87892-e918-5841-aac0-985131b448e1"))
+	(label "PACK+" (at 45.72 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2eac2596-5ef2-5607-b510-56047b3a77f1"))
+	(label "FUSED" (at 64.77 40.64 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b6134807-0488-56a8-8749-eee4af5898ee"))
+	(symbol
+		(lib_id "lipotester:Screw_Terminal_01x02")
+		(at 218.44 22.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e24a9647-568d-55b5-a083-c039a6311fdb")
+		(property "Reference" "J6" (at 221.488 23.114 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "Pack sense" (at 221.488 25.273 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "1729128" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Phoenix Contact" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Board" (at 218.44 22.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6cca25ca-47ed-58da-af08-2702858d144e"))
+		(pin "2" (uuid "ff0ee725-0f44-5be7-b540-14045e22a36a"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "J6") (unit 1))))
+	)
+	(global_label "PACK_DIV" (shape bidirectional) (at 198.12 17.78 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fd4eef75-1eab-5168-b1c3-ae82ce58678f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 17.78 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(global_label "PACK_S-" (shape bidirectional) (at 198.12 30.48 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c056f045-6ef1-509f-aa21-f1e69b407408")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 30.48 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol
+		(lib_id "lipotester:Screw_Terminal_01x02")
+		(at 218.44 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a63faff2-7189-5e13-bf41-d9db66237723")
+		(property "Reference" "J3" (at 221.488 40.894 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "Supply, ground" (at 221.488 43.053 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "1729128" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Phoenix Contact" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Board" (at 218.44 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "a21c2228-461b-5c5f-bf1d-b677c5a1d12e"))
+		(pin "2" (uuid "a1a4d340-c145-517a-bd55-c0d681a67826"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "J3") (unit 1))))
+	)
+	(global_label "VLOAD" (shape bidirectional) (at 198.12 35.56 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b5eae8d9-7f14-5142-a628-e7ea870edcea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 35.56 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(global_label "GND_LINK" (shape bidirectional) (at 198.12 48.26 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e979ae15-d619-5bff-ae64-93b8a8ec66ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 48.26 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol
+		(lib_id "lipotester:Screw_Terminal_01x02")
+		(at 218.44 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa3745a7-201c-5eb8-bc2c-ed2cb61c6706")
+		(property "Reference" "J4" (at 221.488 78.994 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "Gates" (at 221.488 81.153 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "1729128" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Phoenix Contact" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Board" (at 218.44 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e80fdc59-372b-51e3-8f17-c6ec42464983"))
+		(pin "2" (uuid "b53f72a3-8f3e-5aa9-b227-f9d1c190358e"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "J4") (unit 1))))
+	)
+	(global_label "GATE1" (shape bidirectional) (at 198.12 73.66 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b44af783-0ad2-59aa-ad10-10ac1f31c9df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 73.66 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(global_label "GATE2" (shape bidirectional) (at 198.12 86.36 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "45009954-8e6e-5b13-bf6c-074268310251")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 86.36 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol
+		(lib_id "lipotester:Screw_Terminal_01x02")
+		(at 218.44 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1d74461d-420d-5e88-aa6a-c88d537de324")
+		(property "Reference" "J5" (at 221.488 127.254 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "Current sense" (at 221.488 129.413 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "1729128" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "Phoenix Contact" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Board" (at 218.44 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "61d2f65c-600c-5ca3-b238-c850b973e728"))
+		(pin "2" (uuid "c306884c-5d2b-5e59-b3c8-8ce0d2f2e7bf"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "J5") (unit 1))))
+	)
+	(global_label "SHUNT_S+" (shape bidirectional) (at 198.12 121.92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5a3c6b5c-c195-590d-bb95-e109f91304f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 121.92 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(global_label "SHUNT_S-" (shape bidirectional) (at 198.12 134.62 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "94113a85-b204-588a-8b11-482d6ca43aeb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}" (at 198.12 134.62 0) (effects (font (size 1.27 1.27)) (hide yes))))
+	(symbol
+		(lib_id "lipotester:R")
+		(at 64.77 22.86 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "25b1902c-8538-52a8-ac43-445d28e2c287")
+		(property "Reference" "R10" (at 64.77 20.32 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "49k9 0.1%" (at 64.77 25.4 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "YR1B49K9CC" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "TE Connectivity" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Source" "Mouser" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Note" "Solder directly to the QS8 plus contact" (at 64.77 22.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "de4940c5-463d-556c-993f-75df61764241"))
+		(pin "2" (uuid "73470fb2-f89b-537a-9ae7-5f6e92ef501e"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "R10") (unit 1))))
+	)
+	(symbol
+		(lib_id "lipotester:NetTie_2")
+		(at 177.8 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd22bcca-87fb-5be6-95e1-a08839a20334")
+		(property "Reference" "NT1" (at 177.8 27.94 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "wire" (at 180.594 26.543 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "" (at 177.8 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 177.8 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 177.8 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 177.8 25.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "6e15401d-f91e-5918-9390-05b61bd35601"))
+		(pin "2" (uuid "5b51e7e5-5d11-547c-b949-14f6cb51025c"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "NT1") (unit 1))))
+	)
+	(label "PACK-" (at 167.64 25.4 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8f8943fc-23d5-5528-86c9-044db6e82d85"))
+	(symbol
+		(lib_id "lipotester:NetTie_2")
+		(at 177.8 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f9575d6-a167-595d-a91d-a74c64e43d0d")
+		(property "Reference" "NT2" (at 177.8 48.26 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "wire" (at 180.594 46.863 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "" (at 177.8 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 177.8 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 177.8 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Location" "Load plate" (at 177.8 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "35a4d5e7-4887-5621-860c-f514b4366382"))
+		(pin "2" (uuid "fe9142b0-23d1-5f75-9879-801440e2d0e1"))
+		(instances (project "lipotester" (path "/ff21295a-dea0-5519-b2c0-0d872bd62682/44e76d40-91af-51d4-8fdd-089510fa77a3" (reference "NT2") (unit 1))))
+	)
+	(label "PACK-" (at 167.64 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e8c85a3b-8584-5177-ad87-512370b07945"))
+	(text "All of this is on the load plate, wired with 2.5 mm² where it carries 18 A.\nOnly J3 to J6 are on the stripboard." (exclude_from_sim no) (at 17.78 154.94 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "1a09766c-f126-5714-91a9-5d96e86bb938"))
+	(text "Pulse: 18.1 A at 3.85 V per cell, 19.8 A at 4.2 V.\nThe four loads are always in parallel, so a stuck load opens F1.\nJ1 to F1 has no protection: keep it short and insulated." (exclude_from_sim no) (at 17.78 165.1 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "b6a11d39-7500-5757-b717-397bf9b6cdd5"))
+	(text "NT1 and NT2 are plain wires, both from the QS8 minus contact. NT2 is the only ground link." (exclude_from_sim no) (at 17.78 179.07 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "fc4cd85e-01d9-54a0-89c6-e1f6cc8e4e61"))
+	(text "Tabs: D1 = VLOAD, Q1 = LOAD-, Q2 = MID. Each needs an insulating pad and bushing,\nbecause they are screwed to one aluminium plate." (exclude_from_sim no) (at 17.78 184.15 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "48eafae6-4751-5f1e-84a0-56d60decb683"))
+	(embedded_fonts no)
+)
