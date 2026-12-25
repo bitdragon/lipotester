@@ -22,8 +22,9 @@ oled_w = 44.5;  oled_h = 37;
 oled_stack = 3.2;             // glass front to PCB back
 oled_view = 28.5;             // square window; active area is 26.86
 oled_off = [0, 0];            // display centre relative to PCB centre
-// Littelfuse L60030M1PQ, fuse fitted. Read from an unlabelled outline drawing.
-fuse_l = 85;  fuse_w = 19.7;  fuse_h = 38.4;
+// Fuse block with fuse, no cover: room for an Eaton BMM603-1SQ or a Littelfuse L60030M1PQ.
+// Upper bounds from both data sheets, whose dimensions I could only read without labels.
+fuse_l = 95;  fuse_w = 21;  fuse_h = 41;
 // Panel push buttons, not chosen yet
 btn_d = 12.2;  btn_nut = 16;  btn_depth = 18;
 // Top of the stripboard to centre of the ESP32's USB sockets
@@ -233,6 +234,7 @@ module hw_lid() {
         on_pcb(8, 50, 34, 18, 18);     // supply
         on_pcb(54, 48, 26, 20, 9);     // driver
         on_pcb(92, 44, 30, 28, 9);     // one-shot
+        on_pcb(122.5, 38, 7.5, 26, 18); // 4.7 uF film, ECQ-E1475KF
         on_pcb(8, 84, 56, 12, 14);     // terminals to the plate
         on_pcb(74, 84, 54, 12, 12);    // panel header
     }

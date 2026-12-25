@@ -1,7 +1,7 @@
 # Housing
 
 First draft, for the 160 × 100 mm stripboard and the separate load plate.
-Outside: 166.8 × 106.8 × 81.4 mm plus the QS8. Every part fits the 180 × 180 mm bed of the Prusa MINI.
+Outside: 166.8 × 106.8 × 84 mm plus the QS8. Every part fits the 180 × 180 mm bed of the Prusa MINI.
 
 ```sh
 sudo apt install openscad python3-pip
@@ -28,7 +28,7 @@ The variables under "Measure these" in the model are partly assumptions.
 | --- | --- |
 | QS8 male | Size from one shop, "approximately". That the wide 13.5 mm part is at the solder end is assumed; the hold against pulling depends on it |
 | OLED | Outline 44.5 × 37 mm is published. Thickness and position of the picture are assumed |
-| Fuse block | Read from an unlabelled outline drawing |
+| Fuse block | Room for 95 × 21 × 41 mm without a cover, meant for the Eaton BMM603-1SQ or the Littelfuse L60030M1PQ. Taken as upper bounds from drawings read without labels |
 | Buttons | 12 mm panel type, at most 18 mm deep, assumed |
 | ESP32 USB height | Assumed 14.2 mm above the board, on sockets |
 
@@ -42,9 +42,9 @@ PrusaSlicer 2.7.2, "0.20mm QUALITY @MINI", Generic PETG:
 
 | Part | Time | Filament |
 | --- | --- | --- |
-| base | 8 h 46 min | 104 g |
+| base | 9 h 5 min | 108 g |
 | lid | 7 h 26 min | 95 g |
-| qs8_front | 38 min | 8 g |
+| qs8_front | 39 min | 8 g |
 | qs8_rear | 14 min | 3 g |
 | oled_bar, each | 11 min | 1.5 g |
 
@@ -59,4 +59,6 @@ Screw the fuse block down through its own holes; the floor there is 6 mm thick.
 - 3.2 mm holes at x/y from the back left corner: 16/3, 129.5/3, 4/97, 69/97, 156/97 mm, with
   nylon washers on the copper side.
 - ESP32 at the back right, USB facing the back edge.
+- 4.7 µF film capacitor (26 × 7.5 × 18 mm) between the one-shot and the ESP32, at x 122.5 to 130,
+  y 38 to 64 mm. It is too tall for the space under the display.
 - At most 18 mm component height, 9 mm under the display and nothing tall under the buttons.
