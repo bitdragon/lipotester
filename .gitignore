@@ -1,2 +1,6 @@
 /test/test_bench
 /firmware/*/build/
+/hardware/schematic/*-backups/
+/hardware/schematic/*.kicad_prl
+/hardware/schematic/fp-info-cache
+/hardware/schematic/*.lck
