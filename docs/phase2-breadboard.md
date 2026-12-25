@@ -89,6 +89,8 @@ Uncalibrated error, worst case: about 2%. That is 0.5% for each of the two shunt
 This is separate from the breadboard and does not hold up phase 2. It decides whether the fuse protects against two shorted MOSFETs.
 
 - **Source:** two 12 V lead batteries in series with all four load resistors in parallel, which gives about 19 to 20 A for up to 10 s. The KORAD U203 is not enough: at 10 A, twice the rating, the fuse may take up to 4 minutes (UL limit in the datasheet), so that test says little about 18 A.
+- **Wiring:** battery plus, 30 A blade fuse (32 V) as backup, fuse under test, ammeter if it is rated for 20 A, resistors, battery minus. Keep the wire from battery plus to the backup fuse short and insulated: a car battery delivers several hundred amps into a short.
+- **Switching:** close and open the circuit at the resistor end, at least 1 m from the batteries, because of the spark and the hydrogen they can give off. Ventilate the room, and connect battery plus last.
 - **Do:** close the circuit, film the ammeter, and break the circuit by hand after 10 s if the fuse has not opened. Use a cable you can pull apart quickly, wear safety glasses, and keep the resistors on metal.
 - **Pass:** the fuse opens within 10 s. By then each load resistor has taken about 1 kJ and is roughly 80 K warmer. The 10 s are my limit from that estimate, not a datasheet value.
 - **Fail:** no pack gets connected, and I look for a faster fuse.
