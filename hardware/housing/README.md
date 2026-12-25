@@ -27,13 +27,13 @@ Open `lipotester_housing.scad` in OpenSCAD for the assembly; `explode=70` lifts 
 
 The variables under "Measure these" in the model are partly assumptions.
 
-| What | Status |
-| --- | --- |
-| QS8 male | Size from one shop, "approximately". That the wide 13.5 mm part is at the solder end is assumed; the hold against pulling depends on it |
-| OLED | Outline 44.5 × 37 mm is published. Thickness and position of the picture are assumed |
-| Fuse block | Room for 95 × 21 × 41 mm without a cover, meant for the Eaton BMM603-1SQ or the Littelfuse L60030M1PQ. Taken as upper bounds from drawings read without labels |
-| Buttons | 12 mm panel type, at most 18 mm deep, assumed |
-| ESP32 USB height | Assumed 14.2 mm above the board, on sockets |
+| What             | Status                                                                                                                                                         |
+|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| QS8 male         | Size from one shop, "approximately". That the wide 13.5 mm part is at the solder end is assumed; the hold against pulling depends on it                        |
+| OLED             | Outline 44.5 × 37 mm is published. Thickness and position of the picture are assumed                                                                           |
+| Fuse block       | Room for 95 × 21 × 41 mm without a cover, meant for the Eaton BMM603-1SQ or the Littelfuse L60030M1PQ. Taken as upper bounds from drawings read without labels |
+| Buttons          | 12 mm panel type, at most 18 mm deep, assumed                                                                                                                  |
+| ESP32 USB height | Assumed 14.2 mm above the board, on sockets                                                                                                                    |
 
 ## Printing
 
@@ -43,13 +43,13 @@ Not PLA: the "firmware oscillates" fault puts 6 W into the plate, roughly 65 °C
 
 PrusaSlicer 2.7.2, "0.20mm QUALITY @MINI", Generic PETG:
 
-| Part | Time | Filament |
-| --- | --- | --- |
-| base | 9 h 5 min | 108 g |
-| lid | 7 h 26 min | 95 g |
-| qs8_front | 39 min | 8 g |
-| qs8_rear | 14 min | 3 g |
-| oled_bar, each | 11 min | 1.5 g |
+| Part           | Time       | Filament |
+|----------------|------------|----------|
+| base           | 9 h 5 min  | 108 g    |
+| lid            | 7 h 26 min | 95 g     |
+| qs8_front      | 39 min     | 8 g      |
+| qs8_rear       | 14 min     | 3 g      |
+| oled_bar, each | 11 min     | 1.5 g    |
 
 The slicer warns about a long bridge in the lid. The USB opening is the widest one, 27 mm.
 
