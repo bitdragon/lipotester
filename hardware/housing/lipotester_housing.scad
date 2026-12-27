@@ -5,9 +5,11 @@
 //
 //   openscad -D 'part="base"' -o base.stl lipotester_housing.scad
 
-part = "assembly"; // assembly, base, lid, qs8_front, qs8_rear, oled_bar, and the
-                   // fit-check bodies: hw_base, hw_lid, hw_qs8
-explode = 0;       // assembly only: lifts the lid
+include <board_parts.scad>
+
+part = "assembly"; // assembly, base, frame, qs8_front, qs8_rear, oled_bar;
+                   // 2D: panel_text; fit check: a_* and hw_*
+explode = 0;       // assembly only: lifts frame and panel
 show_hardware = true;
 
 /* [Measure these when the parts arrive] */
@@ -20,8 +22,6 @@ qs_rear_len = 7;    // ASSUMED length of the wide part
 // Waveshare 14747: outline is published, the rest is assumed.
 oled_w = 44.5;  oled_h = 37;
 oled_stack = 3.2;             // glass front to PCB back
-oled_view = 28.5;             // square window; active area is 26.86
-oled_off = [0, 0];            // display centre relative to PCB centre
 // Fuse block with fuse, no cover: room for an Eaton BMM603-1SQ or a Littelfuse L60030M1PQ.
 // Upper bounds from both data sheets, whose dimensions I could only read without labels.
 fuse_l = 95;  fuse_w = 21;  fuse_h = 41;
@@ -33,7 +33,7 @@ usb_h = 14.2;
 /* [Board and load plate] */
 pcb = [160, 100, 1.6];
 pcb_clear = 1;        // all round
-pcb_top_room = 24;    // component side to lid
+pcb_top_room = 24;    // component side to panel
 pcb_pins = 3;         // solder side
 air = 6;              // solder side to top of fuse
 plate = [148, 44, 2]; // aluminium
@@ -41,7 +41,8 @@ plate_pos = [6, 4];   // x, yd of its back left corner
 plate_lift = 6;
 
 /* [Printing] */
-wall = 2.4;  floor_t = 3;  top_t = 2.4;
+wall = 2.4;  floor_t = 3;
+panel_t = 3;          // clear acrylic or polycarbonate sheet, not printed
 gap = 0.3;            // between printed parts
 pilot = 2.6;          // M3 screwed straight into plastic
 insert_d = 4.0;  insert_l = 6.3;  // M3 heat-set insert, 5.7 mm long
@@ -53,13 +54,13 @@ in_y = pcb.y + 2*pcb_clear;
 pad_h = 3;                                      // under the fuse block
 z_fuse_top = pad_h + fuse_h;
 z_pcb = z_fuse_top + air + pcb_pins;            // solder face
-z_lid = z_pcb + pcb.z + pcb_top_room;           // inner face of the lid
+z_lid = z_pcb + pcb.z + pcb_top_room;           // underside of the panel
 z_split = z_fuse_top + air - 10.5;              // lugs end below the pins
-out = [in_x + 2*wall, in_y + 2*wall, floor_t + z_lid + top_t];
-echo(outer = out, split = z_split, base_h = z_split + floor_t, lid_h = z_lid + top_t - z_split);
+out = [in_x + 2*wall, in_y + 2*wall, floor_t + z_lid + panel_t];
+echo(outer = out, split = z_split, base_h = z_split + floor_t, frame_h = z_lid - z_split);
 assert(max(out.x, out.y) <= 176, "too large for the 180 mm bed of the MINI");
 
-// Six lid screws: [x, y, rotation]. The lug grows towards local +y.
+// Six screws hold the frame on the base: [x, y, rotation]. The lug grows towards local +y.
 lug_yd = 38;
 lugs = [[30, 0, 0], [135, 0, 0], [30, in_y, 180], [105, in_y, 180],
         [0, in_y - lug_yd, -90], [in_x, in_y - lug_yd, 90]];
@@ -152,54 +153,74 @@ module qs_rear() at_qs() difference() {
     translate([0, -(qs_span/2 - 2.5), qs_z - 5]) cube([50, qs_span - 5, 100]);
 }
 
-// ---- lid ----
-module lid() difference() {
+// ---- frame: printed ring that carries the stripboard and the panel ----
+module frame() difference() {
     union() {
-        translate([-wall, -wall, z_lid]) rbox([out.x, out.y, top_t], 4);
-        shell(z_split, z_lid + 0.01);
-        for (p = board_screws) at_board(p[0], p[1]) translate([0, 0, z_pcb + pcb.z])
-            cylinder(d = 6.4, h = pcb_top_room + 0.01);
-        at_board(oled_c.x, oled_c.y) {
-            // Fence around the display PCB, open in the middle of each side
-            translate([0, 0, z_lid - 2.5]) difference() {
-                cbox([oled_w + 3.6, oled_h + 3.6, 2.51]);
-                translate([0, 0, -1]) cbox([oled_w + 0.6, oled_h + 0.6, 5]);
-                translate([0, 0, -1]) cbox([oled_w - 14, 60, 5]);
-                translate([0, 0, -1]) cbox([80, oled_h - 14, 5]);
+        shell(z_split, z_lid);
+        // Seat for the panel, tapered so that it prints without supports
+        intersection() {
+            translate([-wall, -wall, z_lid - 3]) rbox([out.x, out.y, 3], 4);
+            difference() {
+                translate([-1, -1, z_lid - 2.6]) cube([in_x + 2, in_y + 2, 2.6]);
+                hull() {
+                    translate([0, 0, z_lid - 2.61]) rbox([in_x, in_y, 0.01], 1.6);
+                    translate([2.6, 2.6, z_lid]) rbox([in_x - 5.2, in_y - 5.2, 0.01], 1.6);
+                }
             }
-            for (x = [-1, 1], y = [-1, 1]) translate([x*oled_post.x, y*oled_post.y, z_lid - 8])
-                cylinder(d = 6.4, h = 8.01);
+        }
+        // Columns: board screws from below, panel screws from above. A web ties each to its wall.
+        for (p = board_screws) at_board(p[0], p[1]) translate([0, 0, z_pcb + pcb.z]) {
+            cylinder(d = 6.4, h = pcb_top_room);
+            translate([-1.5, p[1] < 50 ? 0 : -4.5, 0]) cube([3, 4.5, pcb_top_room]);
         }
     }
-    for (p = board_screws) at_board(p[0], p[1]) translate([0, 0, z_pcb]) cylinder(d = pilot, h = 14);
+    for (p = board_screws) at_board(p[0], p[1]) {
+        translate([0, 0, z_pcb]) cylinder(d = pilot, h = 14);
+        translate([0, 0, z_lid - 10]) cylinder(d = pilot, h = 11);
+    }
     for (l = lugs) translate([l[0], l[1], z_split + 5.5]) rotate(l[2])
         translate([0, 1, 0]) rotate([90, 0, 0]) cylinder(d = 3.4, h = 10);
-    at_board(oled_c.x, oled_c.y) {
-        for (x = [-1, 1], y = [-1, 1]) translate([x*oled_post.x, y*oled_post.y, z_lid - 9])
-            cylinder(d = pilot, h = 9);
-        translate([oled_off.x, oled_off.y, z_lid - 0.01]) hull() {
-            cbox([oled_view, oled_view, 0.6]);
-            translate([0, 0, top_t]) cbox([oled_view + 3.5, oled_view + 3.5, 0.1]);
-        }
-    }
-    for (b = buttons) at_board(b[0], b[1]) translate([0, 0, z_lid - 1]) cylinder(d = btn_d, h = 9);
-    labels(2);
     // Both USB sockets, wide enough for the plug bodies
     at_board(usb_x, 0) translate([0, 5, z_pcb + pcb.z + usb_h - 4.75]) cbox([27, 20, 9.5]);
     // Open towards the split, so plugs never have to pass through
     for (c = cable_slots) at_board(0, c[0]) translate([-10, -c[1]/2, z_split - 1])
         cube([12, c[1], z_pcb + pcb.z + 7 - z_split + 1]);
 }
-module labels(h) for (b = buttons) at_board(b[0], b[1] + 14) translate([0, 0, z_lid + top_t - 0.6])
-    linear_extrude(h) text(b[2], size = 4, font = "DejaVu Sans:style=Bold", halign = "center", valign = "center");
-oled_post = [oled_w/2 + 5.2, oled_h/2 - 3];
 
-module oled_bar() difference() {     // two needed
+// ---- clear panel: cut from sheet, carries display and buttons ----
+oled_post = [oled_w/2 + 5.2, oled_h/2 - 3];
+module at_board2(x, yd) translate([x + pcb_clear, by(yd)]) children();
+panel_r = 4;
+panel_holes = concat(     // x, yd, diameter
+    [for (p = board_screws) [p[0], p[1], 3.4]],
+    [for (x = [-1, 1], y = [-1, 1]) [oled_c.x + x*oled_post.x, oled_c.y + y*oled_post.y, 3.4]],
+    [for (b = buttons) [b[0], b[1], btn_d]]);
+module panel_2d() difference() {
+    translate([-wall + panel_r, -wall + panel_r]) offset(panel_r) square([out.x - 2*panel_r, out.y - 2*panel_r]);
+    for (h = panel_holes) at_board2(h[0], h[1]) circle(d = h[2]);
+}
+module labels_2d() for (b = buttons) at_board2(b[0], b[1] + 14)
+    text(b[2], size = 4, font = "DejaVu Sans:style=Bold", halign = "center", valign = "center");
+module panel() translate([0, 0, z_lid]) linear_extrude(panel_t) panel_2d();
+module labels(h) translate([0, 0, z_lid + panel_t - 0.6]) linear_extrude(h) labels_2d();
+
+// Holds one long edge of the display against the panel; two needed.
+module oled_bar() difference() {
+    top = 3 + 8;                          // the panel's underside
+    edge_x = oled_w/2 + 0.3;
+    edge_y = oled_h/2 + 0.3 - oled_post.y;
     union() {
-        translate([0, 0, 0]) cbox([2*oled_post.x + 7, 6.5, 3]);
-        for (s = [-1, 1]) translate([s*(oled_w/2 - 3), 0, 0]) cbox([5, 6, 3 + 8 - oled_stack]);
+        cbox([2*oled_post.x + 6.4, 6.4, 3]);
+        for (s = [-1, 1]) scale([s, 1, 1]) {
+            translate([oled_post.x, 0, 0]) cylinder(d = 6.4, h = top);
+            translate([edge_x, -3.2, 0]) cube([oled_post.x - edge_x, 6.4, top - 0.4]);
+            translate([oled_w/2 - 3, 0, 0]) cbox([5, 6, top - oled_stack]);
+            // Lip along the edge, only at the ends: the display header is in the middle
+            translate([12, 0, 0]) cube([8, edge_y + 1.5, 3]);
+            translate([12, edge_y, 0]) cube([8, 1.5, top - 0.4]);
+        }
     }
-    for (s = [-1, 1]) translate([s*oled_post.x, 0, -1]) cylinder(d = 3.4, h = 20);
+    for (s = [-1, 1]) translate([s*oled_post.x, 0, 1]) cylinder(d = pilot, h = 20);
 }
 
 // ---- hardware, for the pictures and the fit check ----
@@ -219,26 +240,11 @@ module hw_qs8() color("gold") at_qs() translate([qs_body, 0, qs_z]) {
     translate([-qs_rear_len, -qs_span/2, -qs_w_rear/2]) cube([qs_rear_len, qs_span, qs_w_rear]);
     translate([-qs_len, -qs_span/2, -qs_w_front/2]) cube([qs_len, qs_span, qs_w_front]);
 }
-module on_pcb(x, yd, w, d, h) at_board(x + w/2, yd + d/2) translate([0, 0, z_pcb + pcb.z + 0.01]) cbox([w, d, h]);
-// name, x, yd, w, d, h. Footprints from the design check, heights assumed.
-board_parts = [
-    ["Balance plug", 4, 6, 10, 20, 18],
-    ["Voltage dividers", 18, 6, 32, 32, 8],
-    ["ADS1115, cells 1 and 2", 54, 6, 17, 28, 15],
-    ["ADS1115, cells 3 and 4", 73, 6, 17, 28, 15],
-    ["ADS1115, cells 5 and 6", 92, 6, 17, 28, 15],
-    ["ADS1115, current and pack", 111, 6, 17, 28, 15],
-    ["ESP32-S3 board", 131, 6, 26, 70, 17],
-    ["5 V supply", 8, 50, 34, 18, 18],
-    ["Gate driver", 54, 48, 26, 20, 9],
-    ["One-shot timer", 92, 44, 30, 28, 9],
-    ["4.7 uF film capacitor", 122.5, 38, 7.5, 26, 18],  // ECQ-E1475KF
-    ["Terminals to the load plate", 8, 84, 56, 12, 14],
-    ["Header for display, buttons, probe", 74, 84, 54, 12, 12],
-];
-module hw_lid() {
+module on_pcb(p) at_board(p[2], p[5]) translate([0, 0, z_pcb + pcb.z + 0.01 + p[6]])
+    cube([p[4] - p[2], p[5] - p[3], p[7] - p[6]]);
+module hw_frame() {
     hw_board();
-    color("gray") for (p = board_parts) on_pcb(p[1], p[2], p[3], p[4], p[5]);
+    color("gray") for (p = board_parts) on_pcb(p);
     hw_oled();
     hw_buttons();
 }
@@ -246,6 +252,8 @@ module hw_board() {
     color("seagreen") difference() {
         at_board(0, pcb.y) translate([0, 0, z_pcb]) cube(pcb);
         for (p = board_screws) at_board(p[0], p[1]) translate([0, 0, z_pcb - 1]) cylinder(d = 3.2, h = 5);
+        at_board(wire_slot[0], pcb.y + 1) translate([0, 0, z_pcb - 1])
+            cube([wire_slot[2] - wire_slot[0], pcb.y + 1 - wire_slot[1], 5]);
     }
 }
 module hw_oled() {
@@ -256,35 +264,42 @@ module hw_oled() {
 }
 module hw_buttons() {
     color("black") for (b = buttons) at_board(b[0], b[1]) {
-        translate([0, 0, z_lid - btn_depth]) cylinder(d = btn_d - 0.4, h = btn_depth + top_t + 3);
+        translate([0, 0, z_lid - btn_depth]) cylinder(d = btn_d - 0.4, h = btn_depth + panel_t + 3);
         translate([0, 0, z_lid - 3]) cylinder(d = btn_nut, h = 2.9);
     }
 }
 module bars_in_place() at_board(oled_c.x, oled_c.y) for (s = [-1, 1])
-    translate([0, s*oled_post.y, z_lid - 8 - 3]) oled_bar();
+    translate([0, s*oled_post.y, z_lid - 8 - 3]) rotate(s < 0 ? 180 : 0) oled_bar();
 
 // ---- output, in print orientation ----
 if (part == "base") translate([wall, wall, floor_t]) base();
-else if (part == "lid") translate([wall, out.y - wall, z_lid + top_t]) rotate([180, 0, 0]) lid();
+else if (part == "frame") translate([wall, out.y - wall, z_lid]) rotate([180, 0, 0]) frame();
+else if (part == "panel_text") {   // panel_drawing.py takes the sheet from this echo
+    echo(str("PANEL", [out.x, out.y, panel_r, panel_t]));
+    for (h = panel_holes) echo(str("PANEL", [h[0] + pcb_clear + wall, by(h[1]) + wall, h[2]]));
+    translate([wall, wall]) labels_2d();
+}
 else if (part == "qs8_front") translate([0, 0, qs_body]) rotate([0, 90, 0]) translate([0, -by(qs_yd), 0]) qs_front();
 else if (part == "qs8_rear") translate([0, 0, qs_body + qs_plate]) rotate([0, 90, 0]) translate([0, -by(qs_yd), 0]) qs_rear();
 else if (part == "oled_bar") oled_bar();
 // fit check, in assembly position
 else if (part == "a_base") base();
-else if (part == "a_lid") lid();
+else if (part == "a_frame") frame();
+else if (part == "a_panel") panel();
 else if (part == "a_holder") { qs_front(); qs_rear(); }
 else if (part == "a_bars") bars_in_place();
 else if (part == "hw_base") { hw_plate(); hw_fuse(); }
 else if (part == "hw_qs8") hw_qs8();
-else if (part == "hw_lid") hw_lid();
+else if (part == "hw_frame") hw_frame();
 else if (part != "none") {
     color("#e8803a") base();
     color("#444") { qs_front(); qs_rear(); }
     if (show_hardware) { hw_plate(); hw_fuse(); hw_qs8(); }
     translate([0, 0, explode]) {
-        color("#e8803a") lid();
+        color("#e8803a") frame();
         color("#444") bars_in_place();
         color("white") labels(0.65);
-        if (show_hardware) hw_lid();
+        color("#bfe3ee", 0.25) panel();
+        if (show_hardware) hw_frame();
     }
 }

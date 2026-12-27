@@ -168,7 +168,7 @@ for a, b, net, kind in LINKS:
                 fail("link", a, b, net, "runs through", r)
                 break
 
-# ---- housing, numbers from lipotester_housing.scad; the lid is 24 mm above the board ----
+# ---- housing, numbers from lipotester_housing.scad; the clear panel is 24 mm above the board ----
 LID = 24
 SCREWS = [(16, 3), (129.5, 3), (4, 97), (69, 97), (156, 97)]
 OX, OY = 83, 58
@@ -176,6 +176,9 @@ keep = [("display", (OX - 22.25, OY - 18.5, OX + 22.25, OY + 18.5, LID - 3.2, LI
         ("display plug", (OX - 15.25, OY - 10, OX + 15.25, OY + 10, LID - 9.2, LID))]
 for sy in (-15.5, 15.5):
     keep.append(("display bar", (OX - 30.95, OY + sy - 3.25, OX + 30.95, OY + sy + 3.25, LID - 11, LID)))
+for x0 in (-20, 12):     # lips on the display bars
+    for y0 in (-20, 18.7):
+        keep.append(("display bar", (OX + x0, OY + y0, OX + x0 + 8, OY + y0 + 1.6, LID - 11, LID)))
 for bx, by in ((18, 77), (44, 77), (124, 77)):
     keep.append(("button", (bx - 6, by - 6, bx + 6, by + 6, LID - 18, LID)))
 closest = {}
@@ -183,7 +186,7 @@ for r, b in solids:
     if b[0] < 0 or b[1] < 0 or b[2] > 160 or b[3] > 100:
         fail(r, "over the board edge")
     if b[5] > LID - 1:
-        fail(r, "touches the lid")
+        fail(r, "touches the panel")
     for name, k in keep:
         g = gap(b, k)
         closest[name] = min(closest.get(name, (99, "")), (g, r))

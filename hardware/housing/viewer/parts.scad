@@ -4,7 +4,8 @@ part = "none";
 body = "base";
 i = 0;
 if (body == "base") base();
-if (body == "lid") lid();
+if (body == "frame") frame();
+if (body == "panel") panel();
 if (body == "labels") labels(0.65);
 if (body == "qs_front") qs_front();
 if (body == "qs_rear") qs_rear();
@@ -16,5 +17,6 @@ if (body == "resistors") hw_resistors();
 if (body == "to220") hw_to220();
 if (body == "board") hw_board();
 if (body == "oled") hw_oled();
+if (body == "picture") at_board(oled_c.x, oled_c.y) translate([0, 0, z_lid]) cbox([26.86, 26.86, 0.05]);
 if (body == "buttons") hw_buttons();
-if (body == "board_part") { p = board_parts[i]; echo(name = p[0]); on_pcb(p[1], p[2], p[3], p[4], p[5]); }
+if (body == "board_part") on_pcb(board_parts[i]);

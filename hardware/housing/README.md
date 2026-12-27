@@ -1,15 +1,16 @@
 # Housing
 
 First draft, for the 160 × 100 mm stripboard and the separate load plate.
-Outside: 166.8 × 106.8 × 84 mm plus the QS8. Every part fits the 180 × 180 mm bed of the Prusa MINI.
+Outside: 166.8 × 106.8 × 84.6 mm plus the QS8. Every part fits the 180 × 180 mm bed of the Prusa MINI.
 
 ```sh
 sudo apt install openscad python3-pip
-pip install trimesh manifold3d
-./build.sh      # writes stl/, then checks meshes, bed size and collisions
+pip install trimesh manifold3d ezdxf matplotlib
+./build.sh      # writes stl/ with the panel drawing, then checks meshes, bed size and collisions
 ```
 
-Open `lipotester_housing.scad` in OpenSCAD for the assembly; `explode=70` lifts the lid.
+Open `lipotester_housing.scad` in OpenSCAD for the assembly; `explode=70` lifts the frame.
+`board_parts.py` copies the component positions from the stripboard plan; run it after a change there.
 
 `viewer/` holds an interactive 3D page. `python3 viewer/export.py` writes its `model.json`, then
 `python3 -m http.server -d viewer` serves it at http://localhost:8000.
@@ -17,8 +18,10 @@ Open `lipotester_housing.scad` in OpenSCAD for the assembly; `explode=70` lifts 
 ## Layout
 
 - **Base:** load plate at the back, fuse block at the front next to the QS8, so the unfused wire is short.
-- **Lid:** carries the stripboard (component side up), display and buttons. Six screws, then the
-  lid folds away and the fuse and load plate are open.
+- **Frame:** printed ring that carries the stripboard (component side up). Six screws at the sides,
+  then it lifts off together with the panel, and the fuse and load plate are open.
+- **Clear panel:** 3 mm sheet, screwed on top of the frame, so the board stays visible. Display and
+  buttons are mounted on it. The display needs no window; two printed bars hold it from behind.
 - **QS8 holder:** two loose parts dropped into the base. Pulling presses the front part against the
   housing wall, pushing presses the rear plate against two ribs. No screw carries the plug force.
 - **Balance lead and probe:** in the two slots at the left; a cable tie inside each stops the pull.
@@ -46,16 +49,26 @@ PrusaSlicer 2.7.2, "0.20mm QUALITY @MINI", Generic PETG:
 | Part           | Time       | Filament |
 |----------------|------------|----------|
 | base           | 9 h 5 min  | 108 g    |
-| lid            | 7 h 26 min | 95 g     |
+| frame          | 4 h 49 min | 55 g     |
 | qs8_front      | 39 min     | 8 g      |
 | qs8_rear       | 14 min     | 3 g      |
-| oled_bar, each | 11 min     | 1.5 g    |
+| oled_bar, each | 19 min     | 2.5 g    |
 
-The slicer warns about a long bridge in the lid. The USB opening is the widest one, 27 mm.
+The slicer warns about a long bridge in the frame. The USB opening is the widest one, 27 mm.
 
-Hardware: 6 M3 heat-set inserts (5.7 mm) and M3×8 for the lid; M3×8 straight into the plastic for the
-stripboard (5), load plate (4) and display (4); 2 M3×8 with washers on top of the QS8 holder.
+Hardware: 6 M3 heat-set inserts (5.7 mm) and M3×8 for the frame; M3×8 straight into the plastic for the
+stripboard (5) and load plate (4); M3×10 from above for the panel (5) and display bars (4); 2 M3×8 with washers on top of the QS8 holder.
 Screw the fuse block down through its own holes; the floor there is 6 mm thick.
+
+## Clear panel
+
+166.8 × 106.8 × 3 mm, corners R4, nine 3.4 mm and three 12.2 mm holes.
+
+- Laser cut acrylic (PMMA): `stl/panel.dxf`, layer CUT, and ENGRAVE for the button names.
+- By hand: `stl/panel.pdf` is a 1:1 drill template. Polycarbonate cracks less easily than acrylic.
+  Do not laser cut polycarbonate.
+
+The three button holes depend on the real buttons, so measure those before cutting.
 
 ## What the board plan (phase 3) must keep
 
