@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>LipoTester housing in 3D</title>
-<meta name="claude:search" content="Interactive 3D model viewer for the printable housing of a LiPo battery tester. Rotate and zoom the orange case, pull it apart with a slider, cut it open, hide parts and tap one to see its name and size. Also: enclosure preview, exploded view, CAD viewer.">
+<meta name="claude:search" content="Interactive 3D model viewer for the printable housing of a LiPo battery tester. Rotate and zoom the orange case with its clear top panel over the circuit board, pull it apart with a slider, cut it open, hide parts and tap one to see its name and size. Also: enclosure preview, exploded view, CAD viewer.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
@@ -34,18 +34,19 @@ aside p{margin:0;color:var(--soft);font-size:14px}
 <p id="info" aria-live="polite"><b id="name">Loading the model…</b><span id="size"></span></p>
 </main>
 <aside>
-<label class="range" for="apart">Pull apart<input type="range" id="apart" min="0" max="100" value="60"></label>
+<label class="range" for="apart">Pull apart<input type="range" id="apart" min="0" max="100" value="0"></label>
 <label class="range" for="cut">Cut open from the front<input type="range" id="cut" min="0" max="100" value="0"></label>
 <fieldset><legend>View</legend><div id="views"></div></fieldset>
 <fieldset><legend>Show</legend><div id="checks">
-<label class="check" for="s-lid"><input type="checkbox" id="s-lid" checked>Lid</label>
+<label class="check" for="s-panel"><input type="checkbox" id="s-panel" checked>Clear panel, display, buttons</label>
+<label class="check" for="s-frame"><input type="checkbox" id="s-frame" checked>Frame</label>
 <label class="check" for="s-base"><input type="checkbox" id="s-base" checked>Base</label>
-<label class="check" for="s-holder"><input type="checkbox" id="s-holder" checked>QS8 holder, clamps</label>
-<label class="check" for="s-board"><input type="checkbox" id="s-board" checked>Board, display</label>
+<label class="check" for="s-board"><input type="checkbox" id="s-board" checked>Stripboard</label>
+<label class="check" for="s-holder"><input type="checkbox" id="s-holder" checked>QS8 holder</label>
 <label class="check" for="s-plate"><input type="checkbox" id="s-plate" checked>Load plate, fuse, QS8</label>
-<label class="check" for="clear"><input type="checkbox" id="clear">See-through case</label>
+<label class="check" for="clear"><input type="checkbox" id="clear">See-through housing</label>
 </div></fieldset>
-<p>Components are plain blocks that show the space reserved for them. Wires and screws are not drawn.</p>
+<p>Components are plain blocks that show the space reserved for them. The board follows the stripboard plan. Wires and screws are not drawn.</p>
 </aside>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
@@ -53,11 +54,13 @@ aside p{margin:0;color:var(--soft);font-size:14px}
 {
 const $ = id => document.getElementById(id), stage = $('stage');
 const HINT = ['Tap a part for its name', 'Drag to rotate, scroll or pinch to zoom, right-drag or two fingers to move'];
-const COLORS = {base: '#e8803a', lid: '#e8803a', labels: '#ffffff', qs_front: '#4a5157', qs_rear: '#4a5157', bars: '#4a5157',
+const COLORS = {base: '#e8803a', frame: '#e8803a', panel: '#8fd0e6', labels: '#ffffff', qs_front: '#4a5157', qs_rear: '#4a5157', bars: '#4a5157',
   qs8: '#f2c21b', fuse: '#b3261e', sheet: '#c3c9cd', resistors: '#c9992e', to220: '#5a6268', board: '#2f8f5b',
-  oled: '#1c2f6b', buttons: '#22272b', board_part: '#7d8b96'};
-const VIEWS = {Angled: [-.55, -1, .62], Front: [0, -1, .12], Back: [0, 1, .3], Left: [-1, -.12, .15], Right: [1, 0, .15], Top: [0, -.001, 1]};
-const LIFT = 150, CENTER = [81, 51], DEPTH = [-3, 105];
+  oled: '#1f4aa8', picture: '#0b0d10', buttons: '#22272b', board_part: '#7d8b96'};
+const KINDS = {r: '#d9b98a', d: '#30363b', c: '#d98a2b', film5: '#c0392b', film22: '#c0392b', elko: '#2b3a55', dip: '#30363b',
+  recom: '#30363b', xh: '#f0ece2', term: '#3f7fc4', hdr: '#30363b', adc: '#2456a6', esp: '#30363b'};
+const VIEWS = {Angled: [-.45, -1, 1.05], Front: [0, -1, .12], Back: [0, 1, .3], Left: [-1, -.12, .15], Right: [1, 0, .15], Top: [0, -.001, 1]};
+const LIFT = 180, CENTER = [81, 51], DEPTH = [-3, 105];
 const say = (a, b) => { $('name').textContent = a; $('size').textContent = b; };
 const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)).buffer;
 
@@ -89,7 +92,7 @@ async function start(saved) {
     const geometry = new THREE.BufferGeometry();
     geometry.setAttribute('position', new THREE.BufferAttribute(pos, 3));
     geometry.computeVertexNormals();
-    const material = new THREE.MeshLambertMaterial({color: COLORS[p.body], side: THREE.DoubleSide, clippingPlanes: [plane],
+    const material = new THREE.MeshLambertMaterial({color: p.kind && !p.name.endsWith('socket') ? KINDS[p.kind] : COLORS[p.body], side: THREE.DoubleSide, clippingPlanes: [plane],
       polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1});
     const mesh = new THREE.Mesh(geometry, material);
     const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geometry, 30),
@@ -100,14 +103,14 @@ async function start(saved) {
     return Object.assign(mesh, {part: p});
   });
 
-  const shown = p => $(p.group === 'housing' ? (p.body === 'base' ? 's-base' : 's-lid') : 's-' + p.group).checked;
+  const shown = p => $('s-' + p.group).checked;
   function pick(mesh) {
     picked = mesh;
     parts.forEach(m => m.material.emissive.set(m === mesh ? '#5a2400' : '#000000'));
     if (!mesh) return say(...HINT);
-    const p = mesh.part, body = p.body === 'labels' ? parts.find(m => m.part.body === 'lid').part : p;
-    const printed = ['housing', 'holder'].includes(p.group);
-    say(p.name, body.size.map(v => Math.round(v * 10) / 10).join(' × ') + ' mm' + (p.body === 'bars' ? ', both together' : printed ? ', printed' : ', reserved space'));
+    const p = mesh.part, body = p.body === 'labels' ? parts.find(m => m.part.body === 'panel').part : p;
+    const printed = ['base', 'frame', 'qs_front', 'qs_rear', 'bars'].includes(p.body);
+    say(p.name, body.size.map(v => Math.round(v * 10) / 10).join(' × ') + ' mm' + (p.body === 'bars' ? ', printed, both together' : printed ? ', printed' : ['panel', 'labels'].includes(p.body) ? ', cut from acrylic' : p.body === 'picture' ? '' : ', reserved space'));
   }
   function update() {
     const lift = $('apart').value / 100 * LIFT, cut = +$('cut').value;
@@ -116,9 +119,9 @@ async function start(saved) {
     for (const m of parts) {
       m.visible = shown(m.part);
       m.position.z = lift * m.part.lift;
-      const glass = clear && (m.part.body === 'base' || m.part.body === 'lid');
+      const pane = m.part.body === 'panel', glass = pane || clear && ['base', 'frame'].includes(m.part.body);
       if (m.material.transparent !== glass) m.material.needsUpdate = true;
-      m.material.transparent = glass; m.material.opacity = glass ? .22 : 1; m.material.depthWrite = !glass;
+      m.material.transparent = glass; m.material.opacity = pane ? .16 : glass ? .22 : 1; m.material.depthWrite = !glass;
     }
     if (picked && !picked.visible) pick(null);
     controls.target.z = 38 + lift / 2;
@@ -144,9 +147,11 @@ async function start(saved) {
     if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return;
     const r = el.getBoundingClientRect();
     ray.setFromCamera(new THREE.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), camera);
-    const hit = ray.intersectObjects(parts.filter(m => m.visible && !m.material.transparent))
-      .find(h => h.object.part && plane.distanceToPoint(h.point) >= 0);
-    pick(hit ? hit.object : null); draw();
+    const hit = ray.intersectObjects(parts.filter(m => m.visible))
+      .filter(h => h.object.part && plane.distanceToPoint(h.point) >= 0);
+    // Click through clear parts, unless there is nothing behind them
+    const first = hit.find(h => !h.object.material.transparent) || hit[0];
+    pick(first ? first.object : null); draw();
   });
 
   for (const [id, v] of Object.entries(saved.fields || {})) if ($(id)) $(id)[typeof v === 'boolean' ? 'checked' : 'value'] = v;
